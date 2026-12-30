@@ -1,36 +1,10 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="br#rede-globo" tvg-name="AGRO MAIS FHD" tvg-logo="https://img.njkgr.xyz/agromais.png" tvg-chno="1" group-title="ABERTOS",AGRO MAIS FHD
-https://xflex.top/live/94867658/46nfs2/1008.m3u8
-#EXTINF:-1 tvg-id="br#rede-globo" tvg-name="AGRO MAIS SD" tvg-logo="https://img.njkgr.xyz/agromais.png" tvg-chno="2" group-title="ABERTOS",AGRO MAIS SD
-https://xflex.top/live/94867658/46nfs2/1010.m3u8
-#EXTINF:-1 tvg-id="br#band-campinas" tvg-name="BAND CAMPINAS" tvg-logo="https://img.njkgr.xyz/bandeirantes.png" tvg-chno="3" group-title="ABERTOS",BAND CAMPINAS
-https://xflex.top/live/94867658/46nfs2/1030.m3u8
-#EXTINF:-1 tvg-id="BandSaoPaulo.br" tvg-name="BAND SP" tvg-logo="https://img.njkgr.xyz/bandeirantes.png" tvg-chno="4" group-title="ABERTOS",BAND SP
-https://xflex.top/live/94867658/46nfs2/1043.m3u8
-#EXTINF:-1 tvg-id="BandSaoPaulo.br" tvg-name="BAND SP H265" tvg-logo="https://img.njkgr.xyz/bandeirantes.png" tvg-chno="5" group-title="ABERTOS",BAND SP H265
-https://xflex.top/live/94867658/46nfs2/1045.m3u8
 #EXTINF:-1 tvg-id="canal-brasil-fhd" tvg-name="CANAL BRASIL FHD⭐" tvg-logo="" tvg-chno="6" group-title="ABERTOS",CANAL BRASIL FHD⭐
 https://xflex.top/live/94867658/46nfs2/1067.m3u8
 #EXTINF:-1 tvg-id="canal-brasil-hd" tvg-name="CANAL BRASIL HD⭐" tvg-logo="" tvg-chno="7" group-title="ABERTOS",CANAL BRASIL HD⭐
 https://xflex.top/live/94867658/46nfs2/1069.m3u8
 #EXTINF:-1 tvg-id="canal-brasil-sd" tvg-name="CANAL BRASIL SD⭐" tvg-logo="" tvg-chno="8" group-title="ABERTOS",CANAL BRASIL SD⭐
 https://xflex.top/live/94867658/46nfs2/1071.m3u8
-#EXTINF:-1 tvg-id="CanaldoBoi.br" tvg-name="CANAL DO BOI" tvg-logo="https://img.njkgr.xyz/canaldoboi.png" tvg-chno="9" group-title="ABERTOS",CANAL DO BOI
-https://xflex.top/live/94867658/46nfs2/1073.m3u8
-#EXTINF:-1 tvg-id="CANAL UOL" tvg-name="CANAL DO BOI FHD" tvg-logo="https://img.njkgr.xyz/canaldoboi.png" tvg-chno="10" group-title="ABERTOS",CANAL DO BOI FHD
-https://xflex.top/live/94867658/46nfs2/1074.m3u8
-#EXTINF:-1 tvg-id="CANAL UOL" tvg-name="CANAL DO BOI HD" tvg-logo="https://img.njkgr.xyz/canaldoboi.png" tvg-chno="11" group-title="ABERTOS",CANAL DO BOI HD
-https://xflex.top/live/94867658/46nfs2/1075.m3u8
-#EXTINF:-1 tvg-id="CANAL UOL" tvg-name="CANAL DO BOI SD" tvg-logo="" tvg-chno="12" group-title="ABERTOS",CANAL DO BOI SD
-https://xflex.top/live/94867658/46nfs2/1076.m3u8
-#EXTINF:-1 tvg-id="br#canal-brasil-hd" tvg-name="CANAL RURAL FHD" tvg-logo="https://img.njkgr.xyz/canalrural.png" tvg-chno="13" group-title="ABERTOS",CANAL RURAL FHD
-https://xflex.top/live/94867658/46nfs2/1077.m3u8
-#EXTINF:-1 tvg-id="CanalRural.br" tvg-name="CANAL RURAL HD" tvg-logo="https://img.njkgr.xyz/canalrural.png" tvg-chno="14" group-title="ABERTOS",CANAL RURAL HD
-https://xflex.top/live/94867658/46nfs2/1078.m3u8
-#EXTINF:-1 tvg-id="CANAL RURAL" tvg-name="CANAL RURAL SD" tvg-logo="" tvg-chno="15" group-title="ABERTOS",CANAL RURAL SD
-https://xflex.top/live/94867658/46nfs2/1079.m3u8
-#EXTINF:-1 tvg-id="br#canc-o-nova-hd" tvg-name="CANÇÃO NOVA FHD" tvg-logo="https://img.njkgr.xyz/cancaonova.png" tvg-chno="16" group-title="ABERTOS",CANÇÃO NOVA FHD
-https://xflex.top/live/94867658/46nfs2/1080.m3u8
 #EXTINF:-1 tvg-id="futura-fhd" tvg-name="FUTURA FHD⭐" tvg-logo="" tvg-chno="17" group-title="ABERTOS",FUTURA FHD⭐
 https://xflex.top/live/94867658/46nfs2/1227.m3u8
 #EXTINF:-1 tvg-id="FUTURA HD" tvg-name="FUTURA FHD" tvg-logo="https://img.njkgr.xyz/futura.png" tvg-chno="18" group-title="ABERTOS",FUTURA FHD
@@ -41,82 +15,6 @@ https://xflex.top/live/94867658/46nfs2/1229.m3u8
 https://xflex.top/live/94867658/46nfs2/1230.m3u8
 #EXTINF:-1 tvg-id="futura-sd" tvg-name="FUTURA SD⭐" tvg-logo="" tvg-chno="21" group-title="ABERTOS",FUTURA SD⭐
 https://xflex.top/live/94867658/46nfs2/1231.m3u8
-#EXTINF:-1 tvg-id="FUTURA HD" tvg-name="FUTURA SD" tvg-logo="" tvg-chno="22" group-title="ABERTOS",FUTURA SD
-https://xflex.top/live/94867658/46nfs2/1232.m3u8
-#EXTINF:-1 tvg-id="br#gazeta-hd" tvg-name="GAZETA FHD" tvg-logo="https://img.njkgr.xyz/gazeta_hd.png" tvg-chno="23" group-title="ABERTOS",GAZETA FHD
-https://xflex.top/live/94867658/46nfs2/1233.m3u8
-#EXTINF:-1 tvg-id="br#gazeta-hd" tvg-name="GAZETA H265" tvg-logo="https://img.njkgr.xyz/gazeta_hd.png" tvg-chno="24" group-title="ABERTOS",GAZETA H265
-https://xflex.top/live/94867658/46nfs2/1234.m3u8
-#EXTINF:-1 tvg-id="br#gazeta-hd" tvg-name="GAZETA HD" tvg-logo="https://img.njkgr.xyz/gazeta_hd.png" tvg-chno="25" group-title="ABERTOS",GAZETA HD
-https://xflex.top/live/94867658/46nfs2/1235.m3u8
-#EXTINF:-1 tvg-id="br#multishow-hd" tvg-name="POLISHOP FHD" tvg-logo="https://img.njkgr.xyz/polishop.png" tvg-chno="26" group-title="ABERTOS",POLISHOP FHD
-https://xflex.top/live/94867658/46nfs2/1768.m3u8
-#EXTINF:-1 tvg-id="Discovery Channel" tvg-name="POLISHOP HD" tvg-logo="https://img.njkgr.xyz/polishop.png" tvg-chno="27" group-title="ABERTOS",POLISHOP HD
-https://xflex.top/live/94867658/46nfs2/1769.m3u8
-#EXTINF:-1 tvg-id="REDE BRASIL" tvg-name="REDE BRASIL HD" tvg-logo="https://img.njkgr.xyz/redebrasil.png" tvg-chno="28" group-title="ABERTOS",REDE BRASIL HD
-https://xflex.top/live/94867658/46nfs2/1941.m3u8
-#EXTINF:-1 tvg-id="br#rede-gospel-hd" tvg-name="REDE GOSPEL H265" tvg-logo="https://img.njkgr.xyz/redegospel.png" tvg-chno="29" group-title="ABERTOS",REDE GOSPEL H265
-https://xflex.top/live/94867658/46nfs2/1943.m3u8
-#EXTINF:-1 tvg-id="rede-minas-tv-fhd" tvg-name="REDE MINAS TV FHD" tvg-logo="" tvg-chno="30" group-title="ABERTOS",REDE MINAS TV FHD
-https://xflex.top/live/94867658/46nfs2/1945.m3u8
-#EXTINF:-1 tvg-id="REDE TV! HD" tvg-name="REDE TV FHD" tvg-logo="https://img.njkgr.xyz/redetv.png" tvg-chno="31" group-title="ABERTOS",REDE TV FHD
-https://xflex.top/live/94867658/46nfs2/1949.m3u8
-#EXTINF:-1 tvg-id="RedeTV.br" tvg-name="REDE TV H265" tvg-logo="https://img.njkgr.xyz/redetv.png" tvg-chno="32" group-title="ABERTOS",REDE TV H265
-https://xflex.top/live/94867658/46nfs2/1950.m3u8
-#EXTINF:-1 tvg-id="REDE TV! HD" tvg-name="REDE TV HD" tvg-logo="https://img.njkgr.xyz/redetv.png" tvg-chno="33" group-title="ABERTOS",REDE TV HD
-https://xflex.top/live/94867658/46nfs2/1952.m3u8
-#EXTINF:-1 tvg-id="REDE TV! HD" tvg-name="REDE TV SD" tvg-logo="" tvg-chno="34" group-title="ABERTOS",REDE TV SD
-https://xflex.top/live/94867658/46nfs2/1953.ts
-#EXTINF:-1 tvg-id="br#rede-vida-cuiaba" tvg-name="REDE VIDA H265" tvg-logo="https://img.njkgr.xyz/redevida.png" tvg-chno="35" group-title="ABERTOS",REDE VIDA H265
-https://xflex.top/live/94867658/46nfs2/1957.m3u8
-#EXTINF:-1 tvg-id="RBITV.br" tvg-name="RIT TV FHD" tvg-logo="https://img.njkgr.xyz/rit.png" tvg-chno="36" group-title="ABERTOS",RIT TV FHD
-https://xflex.top/live/94867658/46nfs2/1961.m3u8
-#EXTINF:-1 tvg-id="RBITV.br" tvg-name="RIT TV HD" tvg-logo="https://img.njkgr.xyz/rit.png" tvg-chno="37" group-title="ABERTOS",RIT TV HD
-https://xflex.top/live/94867658/46nfs2/1962.m3u8
-#EXTINF:-1 tvg-id="br#terra-viva-hd" tvg-name="TERRA VIVA FHD" tvg-logo="https://img.njkgr.xyz/terraviva.png" tvg-chno="38" group-title="ABERTOS",TERRA VIVA FHD
-https://xflex.top/live/94867658/46nfs2/2080.m3u8
-#EXTINF:-1 tvg-id="br#terra-viva-hd" tvg-name="TERRA VIVA HD" tvg-logo="https://img.njkgr.xyz/terraviva.png" tvg-chno="39" group-title="ABERTOS",TERRA VIVA HD
-https://xflex.top/live/94867658/46nfs2/2081.m3u8
-#EXTINF:-1 tvg-id="VIVA HD" tvg-name="TERRA VIVA SD" tvg-logo="" tvg-chno="40" group-title="ABERTOS",TERRA VIVA SD
-https://xflex.top/live/94867658/46nfs2/2082.m3u8
-#EXTINF:-1 tvg-id="br#tv-aparecida-hd" tvg-name="TV APARECIDA H265" tvg-logo="https://img.njkgr.xyz/aparecida.png" tvg-chno="41" group-title="ABERTOS",TV APARECIDA H265
-https://xflex.top/live/94867658/46nfs2/2118.m3u8
-#EXTINF:-1 tvg-id="TV BRASIL" tvg-name="TV BRASIL FHD" tvg-logo="https://img.njkgr.xyz/tvbrasil.png" tvg-chno="42" group-title="ABERTOS",TV BRASIL FHD
-https://xflex.top/live/94867658/46nfs2/2124.m3u8
-#EXTINF:-1 tvg-id="TV BRASIL" tvg-name="TV BRASIL HD" tvg-logo="https://img.njkgr.xyz/tvbrasil.png" tvg-chno="43" group-title="ABERTOS",TV BRASIL HD
-https://xflex.top/live/94867658/46nfs2/2125.m3u8
-#EXTINF:-1 tvg-id="TV BRASIL" tvg-name="TV BRASIL SD" tvg-logo="" tvg-chno="44" group-title="ABERTOS",TV BRASIL SD
-https://xflex.top/live/94867658/46nfs2/2126.m3u8
-#EXTINF:-1 tvg-id="br#tv-camara-hd" tvg-name="TV CÂMARA FHD" tvg-logo="https://img.njkgr.xyz/tvcamara.png" tvg-chno="45" group-title="ABERTOS",TV CÂMARA FHD
-https://xflex.top/live/94867658/46nfs2/2127.m3u8
-#EXTINF:-1 tvg-id="br#tv-camara-hd" tvg-name="TV CÂMARA HD" tvg-logo="https://img.njkgr.xyz/tvcamara.png" tvg-chno="46" group-title="ABERTOS",TV CÂMARA HD
-https://xflex.top/live/94867658/46nfs2/2128.m3u8
-#EXTINF:-1 tvg-id="TV CÂMARA" tvg-name="TV CÂMARA SD" tvg-logo="" tvg-chno="47" group-title="ABERTOS",TV CÂMARA SD
-https://xflex.top/live/94867658/46nfs2/2129.m3u8
-#EXTINF:-1 tvg-id="br#cultura-hd" tvg-name="TV CULTURA H265" tvg-logo="https://img.njkgr.xyz/cultura.png" tvg-chno="48" group-title="ABERTOS",TV CULTURA H265
-https://xflex.top/live/94867658/46nfs2/1128.m3u8
-#EXTINF:-1 tvg-id="br#cultura-hd" tvg-name="TV CULTURA HD" tvg-logo="https://img.njkgr.xyz/cultura.png" tvg-chno="49" group-title="ABERTOS",TV CULTURA HD
-https://xflex.top/live/94867658/46nfs2/1129.m3u8
-#EXTINF:-1 tvg-id="TVEscola.br" tvg-name="TV ESCOLA HD" tvg-logo="https://img.njkgr.xyz/tvescola.png" tvg-chno="50" group-title="ABERTOS",TV ESCOLA HD
-https://xflex.top/live/94867658/46nfs2/2134.m3u8
-#EXTINF:-1 tvg-id="tv-gazeta-fhd" tvg-name="TV GAZETA FHD" tvg-logo="" tvg-chno="51" group-title="ABERTOS",TV GAZETA FHD
-https://xflex.top/live/94867658/46nfs2/2136.m3u8
-#EXTINF:-1 tvg-id="GAZETA" tvg-name="TV GAZETA HD" tvg-logo="" tvg-chno="52" group-title="ABERTOS",TV GAZETA HD
-https://xflex.top/live/94867658/46nfs2/2137.m3u8
-#EXTINF:-1 tvg-id="GAZETA" tvg-name="TV GAZETA SD" tvg-logo="" tvg-chno="53" group-title="ABERTOS",TV GAZETA SD
-https://xflex.top/live/94867658/46nfs2/2138.m3u8
-#EXTINF:-1 tvg-id="br#tv-justica" tvg-name="TV JUSTIÇA FHD" tvg-logo="https://img.njkgr.xyz/tvjustica.png" tvg-chno="54" group-title="ABERTOS",TV JUSTIÇA FHD
-https://xflex.top/live/94867658/46nfs2/2141.m3u8
-#EXTINF:-1 tvg-id="br#tv-justica" tvg-name="TV JUSTIÇA HD" tvg-logo="https://img.njkgr.xyz/tvjustica.png" tvg-chno="55" group-title="ABERTOS",TV JUSTIÇA HD
-https://xflex.top/live/94867658/46nfs2/2142.m3u8
-#EXTINF:-1 tvg-id="TV JUSTIÇA" tvg-name="TV JUSTIÇA SD" tvg-logo="" tvg-chno="56" group-title="ABERTOS",TV JUSTIÇA SD
-https://xflex.top/live/94867658/46nfs2/2143.m3u8
-#EXTINF:-1 tvg-id="br#tv-senado-hd" tvg-name="TV SENADO FHD" tvg-logo="https://img.njkgr.xyz/tvsenado.png" tvg-chno="57" group-title="ABERTOS",TV SENADO FHD
-https://xflex.top/live/94867658/46nfs2/2157.m3u8
-#EXTINF:-1 tvg-id="br#tv-senado-hd" tvg-name="TV SENADO HD" tvg-logo="https://img.njkgr.xyz/tvsenado.png" tvg-chno="58" group-title="ABERTOS",TV SENADO HD
-https://xflex.top/live/94867658/46nfs2/2158.m3u8
-#EXTINF:-1 tvg-id="TV SENADO" tvg-name="TV SENADO SD" tvg-logo="" tvg-chno="59" group-title="ABERTOS",TV SENADO SD
-https://xflex.top/live/94867658/46nfs2/2159.m3u8
 #EXTINF:-1 tvg-id="globo-eptv-campinas-fhd" tvg-name="GLOBO EPTV CAMPINAS FHD⭐" tvg-logo="" tvg-chno="60" group-title="GLOBOS",GLOBO EPTV CAMPINAS FHD⭐
 https://xflex.top/live/94867658/46nfs2/1241.m3u8
 #EXTINF:-1 tvg-id="globo-eptv-campinas-hd" tvg-name="GLOBO EPTV CAMPINAS HD⭐" tvg-logo="" tvg-chno="61" group-title="GLOBOS",GLOBO EPTV CAMPINAS HD⭐
@@ -795,392 +693,68 @@ https://xflex.top/live/94867658/46nfs2/1606.m3u8
 https://xflex.top/live/94867658/46nfs2/1607.m3u8
 #EXTINF:-1 tvg-id="BAND HD" tvg-name="BAND BAHIA" tvg-logo="" tvg-chno="398" group-title="BAND",BAND BAHIA
 https://xflex.top/live/94867658/46nfs2/1029.ts
-#EXTINF:-1 tvg-id="BAND HD" tvg-name="BAND CAMPINAS FHD" tvg-logo="https://img.njkgr.xyz/bandeirantes.png" tvg-chno="399" group-title="BAND",BAND CAMPINAS FHD
-https://xflex.top/live/94867658/46nfs2/1031.m3u8
-#EXTINF:-1 tvg-id="BAND HD" tvg-name="BAND CAMPINAS HD" tvg-logo="" tvg-chno="400" group-title="BAND",BAND CAMPINAS HD
-https://xflex.top/live/94867658/46nfs2/1032.m3u8
-#EXTINF:-1 tvg-id="BAND HD" tvg-name="BAND CAMPINAS SD" tvg-logo="" tvg-chno="401" group-title="BAND",BAND CAMPINAS SD
-https://xflex.top/live/94867658/46nfs2/1033.m3u8
-#EXTINF:-1 tvg-id="BAND HD" tvg-name="BAND CEARA" tvg-logo="" tvg-chno="402" group-title="BAND",BAND CEARA
-https://xflex.top/live/94867658/46nfs2/1034.ts
-#EXTINF:-1 tvg-id="BAND HD" tvg-name="BAND MG FHD" tvg-logo="" tvg-chno="403" group-title="BAND",BAND MG FHD
-https://xflex.top/live/94867658/46nfs2/1035.m3u8
-#EXTINF:-1 tvg-id="BAND HD" tvg-name="BAND MG HD" tvg-logo="" tvg-chno="404" group-title="BAND",BAND MG HD
-https://xflex.top/live/94867658/46nfs2/1036.ts
-#EXTINF:-1 tvg-id="BAND HD" tvg-name="BAND RJ HD" tvg-logo="" tvg-chno="405" group-title="BAND",BAND RJ HD
-https://xflex.top/live/94867658/46nfs2/1041.m3u8
-#EXTINF:-1 tvg-id="BAND HD" tvg-name="BAND RS HD" tvg-logo="" tvg-chno="406" group-title="BAND",BAND RS HD
-https://xflex.top/live/94867658/46nfs2/1042.m3u8
-#EXTINF:-1 tvg-id="BAND HD" tvg-name="BAND SP FHD" tvg-logo="https://img.njkgr.xyz/bandeirantes.png" tvg-chno="407" group-title="BAND",BAND SP FHD
-https://xflex.top/live/94867658/46nfs2/1044.m3u8
-#EXTINF:-1 tvg-id="BAND HD" tvg-name="BAND SP HD" tvg-logo="https://img.njkgr.xyz/bandeirantes.png" tvg-chno="408" group-title="BAND",BAND SP HD
-https://xflex.top/live/94867658/46nfs2/1046.m3u8
-#EXTINF:-1 tvg-id="BAND HD" tvg-name="BAND SP SD" tvg-logo="" tvg-chno="409" group-title="BAND",BAND SP SD
-https://xflex.top/live/94867658/46nfs2/1047.m3u8
-#EXTINF:-1 tvg-id="BAND HD" tvg-name="BAND TAUBATE" tvg-logo="" tvg-chno="410" group-title="BAND",BAND TAUBATE
-https://xflex.top/live/94867658/46nfs2/1049.ts
-#EXTINF:-1 tvg-id="BAND HD" tvg-name="BAND TV TAROBA CASCAVEL" tvg-logo="" tvg-chno="411" group-title="BAND",BAND TV TAROBA CASCAVEL
-https://xflex.top/live/94867658/46nfs2/1050.m3u8
-#EXTINF:-1 tvg-id="BAND HD" tvg-name="BAND TV TAROBA PARANA" tvg-logo="" tvg-chno="412" group-title="BAND",BAND TV TAROBA PARANA
-https://xflex.top/live/94867658/46nfs2/1051.m3u8
-#EXTINF:-1 tvg-id="BAND HD" tvg-name="BAND TV TRIBUNA RECIFE" tvg-logo="" tvg-chno="413" group-title="BAND",BAND TV TRIBUNA RECIFE
-https://xflex.top/live/94867658/46nfs2/1052.m3u8
-#EXTINF:-1 tvg-id="DISCOVERY HD" tvg-name="DISCOVERY CHANNEL FHD" tvg-logo="https://img.njkgr.xyz/discoverychannelhd.png" tvg-chno="414" group-title="DISCOVERY",DISCOVERY CHANNEL FHD
-https://xflex.top/live/94867658/46nfs2/1142.m3u8
-#EXTINF:-1 tvg-id="DiscoveryChannel.br" tvg-name="DISCOVERY CHANNEL H265" tvg-logo="https://img.njkgr.xyz/discoverychannelhd.png" tvg-chno="415" group-title="DISCOVERY",DISCOVERY CHANNEL H265
-https://xflex.top/live/94867658/46nfs2/1143.m3u8
-#EXTINF:-1 tvg-id="DISCOVERY HD" tvg-name="DISCOVERY CHANNEL HD" tvg-logo="https://img.njkgr.xyz/discoverychannelhd.png" tvg-chno="416" group-title="DISCOVERY",DISCOVERY CHANNEL HD
-https://xflex.top/live/94867658/46nfs2/1145.m3u8
-#EXTINF:-1 tvg-id="DISCOVERY HD" tvg-name="DISCOVERY CHANNEL SD" tvg-logo="" tvg-chno="417" group-title="DISCOVERY",DISCOVERY CHANNEL SD
-https://xflex.top/live/94867658/46nfs2/1146.m3u8
-#EXTINF:-1 tvg-id="DISCOVERY HOME&HEALTH HD" tvg-name="DISCOVERY H&H FHD" tvg-logo="https://img.njkgr.xyz/dischomeandhealthhd.png" tvg-chno="418" group-title="DISCOVERY",DISCOVERY H&H FHD
-https://xflex.top/live/94867658/46nfs2/1148.m3u8
-#EXTINF:-1 tvg-id="br#discovery-home-health-hd" tvg-name="DISCOVERY H&H H265" tvg-logo="https://img.njkgr.xyz/dischomeandhealthhd.png" tvg-chno="419" group-title="DISCOVERY",DISCOVERY H&H H265
-https://xflex.top/live/94867658/46nfs2/1149.m3u8
-#EXTINF:-1 tvg-id="DISCOVERY HOME&HEALTH HD" tvg-name="DISCOVERY H&H HD" tvg-logo="https://img.njkgr.xyz/dischomeandhealthhd.png" tvg-chno="420" group-title="DISCOVERY",DISCOVERY H&H HD
-https://xflex.top/live/94867658/46nfs2/1151.m3u8
-#EXTINF:-1 tvg-id="DISCOVERY HOME&HEALTH HD" tvg-name="DISCOVERY H&H SD" tvg-logo="" tvg-chno="421" group-title="DISCOVERY",DISCOVERY H&H SD
-https://xflex.top/live/94867658/46nfs2/1152.m3u8
-#EXTINF:-1 tvg-id="br#discovery-science-hd" tvg-name="DISCOVERY SCIENCE" tvg-logo="https://img.njkgr.xyz/discoveryscience.png" tvg-chno="422" group-title="DISCOVERY",DISCOVERY SCIENCE
-https://xflex.top/live/94867658/46nfs2/1158.m3u8
-#EXTINF:-1 tvg-id="DISCOVERY SCIENCE HD" tvg-name="DISCOVERY SCIENCE FHD" tvg-logo="https://img.njkgr.xyz/discoveryscience.png" tvg-chno="423" group-title="DISCOVERY",DISCOVERY SCIENCE FHD
-https://xflex.top/live/94867658/46nfs2/1159.m3u8
-#EXTINF:-1 tvg-id="DISCOVERY SCIENCE HD" tvg-name="DISCOVERY SCIENCE HD" tvg-logo="https://img.njkgr.xyz/discoveryscience.png" tvg-chno="424" group-title="DISCOVERY",DISCOVERY SCIENCE HD
-https://xflex.top/live/94867658/46nfs2/1161.m3u8
-#EXTINF:-1 tvg-id="DISCOVERY SCIENCE HD" tvg-name="DISCOVERY SCIENCE SD" tvg-logo="" tvg-chno="425" group-title="DISCOVERY",DISCOVERY SCIENCE SD
-https://xflex.top/live/94867658/46nfs2/1162.m3u8
-#EXTINF:-1 tvg-id="DiscoveryTheater.br" tvg-name="DISCOVERY THEATER" tvg-logo="https://img.njkgr.xyz/discoverytheaterhd.png" tvg-chno="426" group-title="DISCOVERY",DISCOVERY THEATER
-https://xflex.top/live/94867658/46nfs2/1163.m3u8
-#EXTINF:-1 tvg-id="DISCOVERY THEATER HD" tvg-name="DISCOVERY THEATER FHD" tvg-logo="https://img.njkgr.xyz/discoverytheaterhd.png" tvg-chno="427" group-title="DISCOVERY",DISCOVERY THEATER FHD
-https://xflex.top/live/94867658/46nfs2/1164.m3u8
-#EXTINF:-1 tvg-id="DiscoveryTheater.br" tvg-name="DISCOVERY THEATER H265" tvg-logo="https://img.njkgr.xyz/discoverytheaterhd.png" tvg-chno="428" group-title="DISCOVERY",DISCOVERY THEATER H265
-https://xflex.top/live/94867658/46nfs2/1165.m3u8
-#EXTINF:-1 tvg-id="DISCOVERY THEATER HD" tvg-name="DISCOVERY THEATER HD" tvg-logo="https://img.njkgr.xyz/discoverytheaterhd.png" tvg-chno="429" group-title="DISCOVERY",DISCOVERY THEATER HD
-https://xflex.top/live/94867658/46nfs2/1167.m3u8
-#EXTINF:-1 tvg-id="DISCOVERY THEATER HD" tvg-name="DISCOVERY THEATER SD" tvg-logo="" tvg-chno="430" group-title="DISCOVERY",DISCOVERY THEATER SD
-https://xflex.top/live/94867658/46nfs2/1168.ts
-#EXTINF:-1 tvg-id="br#discovery-turbo-hd" tvg-name="DISCOVERY TURBO" tvg-logo="https://img.njkgr.xyz/discoveryturbo.png" tvg-chno="431" group-title="DISCOVERY",DISCOVERY TURBO
-https://xflex.top/live/94867658/46nfs2/1169.m3u8
-#EXTINF:-1 tvg-id="DISCOVERY TURBO HD" tvg-name="DISCOVERY TURBO FHD" tvg-logo="https://img.njkgr.xyz/discoveryturbo.png" tvg-chno="432" group-title="DISCOVERY",DISCOVERY TURBO FHD
-https://xflex.top/live/94867658/46nfs2/1170.m3u8
-#EXTINF:-1 tvg-id="br#discovery-turbo-hd" tvg-name="DISCOVERY TURBO H265" tvg-logo="https://img.njkgr.xyz/discoveryturbo.png" tvg-chno="433" group-title="DISCOVERY",DISCOVERY TURBO H265
-https://xflex.top/live/94867658/46nfs2/1171.m3u8
-#EXTINF:-1 tvg-id="DISCOVERY TURBO HD" tvg-name="DISCOVERY TURBO HD" tvg-logo="https://img.njkgr.xyz/discoveryturbo.png" tvg-chno="434" group-title="DISCOVERY",DISCOVERY TURBO HD
-https://xflex.top/live/94867658/46nfs2/1173.m3u8
-#EXTINF:-1 tvg-id="DISCOVERY TURBO HD" tvg-name="DISCOVERY TURBO SD" tvg-logo="" tvg-chno="435" group-title="DISCOVERY",DISCOVERY TURBO SD
-https://xflex.top/live/94867658/46nfs2/1174.m3u8
-#EXTINF:-1 tvg-id="DISCOVERY WORLD HD" tvg-name="DISCOVERY WORLD FHD" tvg-logo="https://img.njkgr.xyz/discoveryworldhd.png" tvg-chno="436" group-title="DISCOVERY",DISCOVERY WORLD FHD
-https://xflex.top/live/94867658/46nfs2/1176.m3u8
-#EXTINF:-1 tvg-id="DiscoveryWorld.br" tvg-name="DISCOVERY WORLD H265" tvg-logo="https://img.njkgr.xyz/discoveryworldhd.png" tvg-chno="437" group-title="DISCOVERY",DISCOVERY WORLD H265
-https://xflex.top/live/94867658/46nfs2/1177.m3u8
-#EXTINF:-1 tvg-id="DISCOVERY WORLD HD" tvg-name="DISCOVERY WORLD HD" tvg-logo="https://img.njkgr.xyz/discoveryworldhd.png" tvg-chno="438" group-title="DISCOVERY",DISCOVERY WORLD HD
-https://xflex.top/live/94867658/46nfs2/1179.m3u8
-#EXTINF:-1 tvg-id="DISCOVERY WORLD HD" tvg-name="DISCOVERY WORLD SD" tvg-logo="" tvg-chno="439" group-title="DISCOVERY",DISCOVERY WORLD SD
-https://xflex.top/live/94867658/46nfs2/1180.m3u8
-#EXTINF:-1 tvg-id="ID HD" tvg-name="INVESTIGAÇÃO DISCOVERY FHD" tvg-logo="https://img.njkgr.xyz/idinvestigacaodiscovery.png" tvg-chno="440" group-title="DISCOVERY",INVESTIGAÇÃO DISCOVERY FHD
-https://xflex.top/live/94867658/46nfs2/1675.m3u8
-#EXTINF:-1 tvg-id="br#investigacao-discovery-hd" tvg-name="INVESTIGAÇÃO DISCOVERY H265" tvg-logo="https://img.njkgr.xyz/idinvestigacaodiscovery.png" tvg-chno="441" group-title="DISCOVERY",INVESTIGAÇÃO DISCOVERY H265
-https://xflex.top/live/94867658/46nfs2/1676.m3u8
-#EXTINF:-1 tvg-id="ID HD" tvg-name="INVESTIGAÇÃO DISCOVERY HD" tvg-logo="https://img.njkgr.xyz/idinvestigacaodiscovery.png" tvg-chno="442" group-title="DISCOVERY",INVESTIGAÇÃO DISCOVERY HD
-https://xflex.top/live/94867658/46nfs2/1678.m3u8
-#EXTINF:-1 tvg-id="ID HD" tvg-name="INVESTIGAÇÃO DISCOVERY SD" tvg-logo="" tvg-chno="443" group-title="DISCOVERY",INVESTIGAÇÃO DISCOVERY SD
-https://xflex.top/live/94867658/46nfs2/1679.m3u8
-#EXTINF:-1 tvg-id="A&E" tvg-name="A&E FHD" tvg-logo="http://206.109.58.14/logos/a&e.png" tvg-chno="444" group-title="DOCUMENTARIOS",A&E FHD
-https://xflex.top/live/94867658/46nfs2/1001.m3u8
-#EXTINF:-1 tvg-id="A&E" tvg-name="A&E HD" tvg-logo="http://206.109.58.14/logos/a&e.png" tvg-chno="445" group-title="DOCUMENTARIOS",A&E HD
-https://xflex.top/live/94867658/46nfs2/1003.m3u8
-#EXTINF:-1 tvg-id="A&E" tvg-name="A&E SD" tvg-logo="" tvg-chno="446" group-title="DOCUMENTARIOS",A&E SD
-https://xflex.top/live/94867658/46nfs2/1004.m3u8
-#EXTINF:-1 tvg-id="ANIMAL PLANET HD" tvg-name="ANIMAL PLANET FHD" tvg-logo="" tvg-chno="447" group-title="DOCUMENTARIOS",ANIMAL PLANET FHD
-https://xflex.top/live/94867658/46nfs2/1016.m3u8
-#EXTINF:-1 tvg-id="ANIMAL PLANET HD" tvg-name="ANIMAL PLANET HD" tvg-logo="" tvg-chno="448" group-title="DOCUMENTARIOS",ANIMAL PLANET HD
-https://xflex.top/live/94867658/46nfs2/1018.m3u8
-#EXTINF:-1 tvg-id="ANIMAL PLANET HD" tvg-name="ANIMAL PLANET SD" tvg-logo="" tvg-chno="449" group-title="DOCUMENTARIOS",ANIMAL PLANET SD
-https://xflex.top/live/94867658/46nfs2/1019.m3u8
-#EXTINF:-1 tvg-id="HISTORY 2" tvg-name="H2 FHD" tvg-logo="" tvg-chno="450" group-title="DOCUMENTARIOS",H2 FHD
-https://xflex.top/live/94867658/46nfs2/1634.ts
-#EXTINF:-1 tvg-id="HISTORY 2" tvg-name="H2 HD" tvg-logo="" tvg-chno="451" group-title="DOCUMENTARIOS",H2 HD
-https://xflex.top/live/94867658/46nfs2/1636.ts
-#EXTINF:-1 tvg-id="HISTORY 2" tvg-name="H2 SD" tvg-logo="" tvg-chno="452" group-title="DOCUMENTARIOS",H2 SD
-https://xflex.top/live/94867658/46nfs2/1637.m3u8
-#EXTINF:-1 tvg-id="HGTV HD" tvg-name="HGTV FHD" tvg-logo="" tvg-chno="453" group-title="DOCUMENTARIOS",HGTV FHD
-https://xflex.top/live/94867658/46nfs2/1672.m3u8
-#EXTINF:-1 tvg-id="HGTV HD" tvg-name="HGTV HD" tvg-logo="" tvg-chno="454" group-title="DOCUMENTARIOS",HGTV HD
-https://xflex.top/live/94867658/46nfs2/1673.m3u8
-#EXTINF:-1 tvg-id="HGTV HD" tvg-name="HGTV SD" tvg-logo="" tvg-chno="455" group-title="DOCUMENTARIOS",HGTV SD
-https://xflex.top/live/94867658/46nfs2/1674.m3u8
-#EXTINF:-1 tvg-id="HISTORY" tvg-name="HISTORY FHD" tvg-logo="" tvg-chno="456" group-title="DOCUMENTARIOS",HISTORY FHD
-https://xflex.top/live/94867658/46nfs2/2083.m3u8
-#EXTINF:-1 tvg-id="HISTORY" tvg-name="HISTORY HD" tvg-logo="" tvg-chno="457" group-title="DOCUMENTARIOS",HISTORY HD
-https://xflex.top/live/94867658/46nfs2/2085.m3u8
-#EXTINF:-1 tvg-id="HISTORY" tvg-name="HISTORY SD" tvg-logo="" tvg-chno="458" group-title="DOCUMENTARIOS",HISTORY SD
-https://xflex.top/live/94867658/46nfs2/2086.m3u8
-#EXTINF:-1 tvg-id="ESPN 2" tvg-name="ESPN 2 FHD" tvg-logo="" tvg-chno="459" group-title="ESPN",ESPN 2 FHD
-https://xflex.top/live/94867658/46nfs2/1191.m3u8
-#EXTINF:-1 tvg-id="ESPN 2" tvg-name="ESPN 2 HD" tvg-logo="" tvg-chno="460" group-title="ESPN",ESPN 2 HD
-https://xflex.top/live/94867658/46nfs2/1193.m3u8
-#EXTINF:-1 tvg-id="ESPN 2" tvg-name="ESPN 2 SD" tvg-logo="" tvg-chno="461" group-title="ESPN",ESPN 2 SD
-https://xflex.top/live/94867658/46nfs2/1194.m3u8
-#EXTINF:-1 tvg-id="ESPN 3" tvg-name="ESPN 3 FHD" tvg-logo="" tvg-chno="462" group-title="ESPN",ESPN 3 FHD
-https://xflex.top/live/94867658/46nfs2/1195.m3u8
-#EXTINF:-1 tvg-id="ESPN 3" tvg-name="ESPN 3 HD" tvg-logo="" tvg-chno="463" group-title="ESPN",ESPN 3 HD
-https://xflex.top/live/94867658/46nfs2/1196.m3u8
-#EXTINF:-1 tvg-id="ESPN 3" tvg-name="ESPN 3 SD" tvg-logo="" tvg-chno="464" group-title="ESPN",ESPN 3 SD
-https://xflex.top/live/94867658/46nfs2/1197.m3u8
-#EXTINF:-1 tvg-id="ESPN 4" tvg-name="ESPN 4 FHD" tvg-logo="" tvg-chno="465" group-title="ESPN",ESPN 4 FHD
-https://xflex.top/live/94867658/46nfs2/1198.m3u8
-#EXTINF:-1 tvg-id="ESPN 4" tvg-name="ESPN 4 HD" tvg-logo="" tvg-chno="466" group-title="ESPN",ESPN 4 HD
-https://xflex.top/live/94867658/46nfs2/1199.m3u8
-#EXTINF:-1 tvg-id="ESPN 4" tvg-name="ESPN 4 SD" tvg-logo="" tvg-chno="467" group-title="ESPN",ESPN 4 SD
-https://xflex.top/live/94867658/46nfs2/1200.m3u8
-#EXTINF:-1 tvg-id="ESPN 5" tvg-name="ESPN 5 FHD" tvg-logo="" tvg-chno="468" group-title="ESPN",ESPN 5 FHD
-https://xflex.top/live/94867658/46nfs2/1202.m3u8
-#EXTINF:-1 tvg-id="ESPN 5" tvg-name="ESPN 5 HD" tvg-logo="" tvg-chno="469" group-title="ESPN",ESPN 5 HD
-https://xflex.top/live/94867658/46nfs2/1203.m3u8
-#EXTINF:-1 tvg-id="ESPN 5" tvg-name="ESPN 5 SD" tvg-logo="" tvg-chno="470" group-title="ESPN",ESPN 5 SD
-https://xflex.top/live/94867658/46nfs2/1204.m3u8
-#EXTINF:-1 tvg-id="ESPN 6" tvg-name="ESPN 6 FHD" tvg-logo="" tvg-chno="471" group-title="ESPN",ESPN 6 FHD
-https://xflex.top/live/94867658/46nfs2/1206.m3u8
-#EXTINF:-1 tvg-id="ESPN 6" tvg-name="ESPN 6 HD" tvg-logo="" tvg-chno="472" group-title="ESPN",ESPN 6 HD
-https://xflex.top/live/94867658/46nfs2/1208.m3u8
-#EXTINF:-1 tvg-id="ESPN 6" tvg-name="ESPN 6 SD" tvg-logo="" tvg-chno="473" group-title="ESPN",ESPN 6 SD
-https://xflex.top/live/94867658/46nfs2/1209.m3u8
-#EXTINF:-1 tvg-id="ESPN" tvg-name="ESPN FHD" tvg-logo="" tvg-chno="474" group-title="ESPN",ESPN FHD
-https://xflex.top/live/94867658/46nfs2/1210.m3u8
-#EXTINF:-1 tvg-id="ESPN" tvg-name="ESPN HD" tvg-logo="" tvg-chno="475" group-title="ESPN",ESPN HD
-https://xflex.top/live/94867658/46nfs2/1212.m3u8
-#EXTINF:-1 tvg-id="ESPN" tvg-name="ESPN SD" tvg-logo="" tvg-chno="476" group-title="ESPN",ESPN SD
-https://xflex.top/live/94867658/46nfs2/1213.m3u8
 #EXTINF:-1 tvg-id="sportv-2-fhd" tvg-name="SPORTV 2 FHD⭐" tvg-logo="" tvg-chno="477" group-title="SPORTV",SPORTV 2 FHD⭐
 https://xflex.top/live/94867658/46nfs2/2012.m3u8
-#EXTINF:-1 tvg-id="SPORTV 2" tvg-name="SPORTV 2 FHD" tvg-logo="" tvg-chno="478" group-title="SPORTV",SPORTV 2 FHD
-https://xflex.top/live/94867658/46nfs2/2013.m3u8
 #EXTINF:-1 tvg-id="sportv-2-hd" tvg-name="SPORTV 2 HD⭐" tvg-logo="" tvg-chno="479" group-title="SPORTV",SPORTV 2 HD⭐
 https://xflex.top/live/94867658/46nfs2/2015.m3u8
-#EXTINF:-1 tvg-id="SPORTV 2" tvg-name="SPORTV 2 HD" tvg-logo="" tvg-chno="480" group-title="SPORTV",SPORTV 2 HD
-https://xflex.top/live/94867658/46nfs2/2016.m3u8
 #EXTINF:-1 tvg-id="sportv-2-sd" tvg-name="SPORTV 2 SD⭐" tvg-logo="" tvg-chno="481" group-title="SPORTV",SPORTV 2 SD⭐
 https://xflex.top/live/94867658/46nfs2/2017.m3u8
-#EXTINF:-1 tvg-id="SPORTV 2" tvg-name="SPORTV 2 SD" tvg-logo="" tvg-chno="482" group-title="SPORTV",SPORTV 2 SD
-https://xflex.top/live/94867658/46nfs2/2018.m3u8
 #EXTINF:-1 tvg-id="sportv-3-fhd" tvg-name="SPORTV 3 FHD⭐" tvg-logo="" tvg-chno="483" group-title="SPORTV",SPORTV 3 FHD⭐
 https://xflex.top/live/94867658/46nfs2/2019.m3u8
-#EXTINF:-1 tvg-id="SPORTV 3" tvg-name="SPORTV 3 FHD" tvg-logo="" tvg-chno="484" group-title="SPORTV",SPORTV 3 FHD
-https://xflex.top/live/94867658/46nfs2/2020.m3u8
 #EXTINF:-1 tvg-id="sportv-3-hd" tvg-name="SPORTV 3 HD⭐" tvg-logo="" tvg-chno="485" group-title="SPORTV",SPORTV 3 HD⭐
 https://xflex.top/live/94867658/46nfs2/2022.m3u8
-#EXTINF:-1 tvg-id="SPORTV 3" tvg-name="SPORTV 3 HD" tvg-logo="" tvg-chno="486" group-title="SPORTV",SPORTV 3 HD
-https://xflex.top/live/94867658/46nfs2/2023.m3u8
 #EXTINF:-1 tvg-id="sportv-3-sd" tvg-name="SPORTV 3 SD⭐" tvg-logo="" tvg-chno="487" group-title="SPORTV",SPORTV 3 SD⭐
 https://xflex.top/live/94867658/46nfs2/2024.m3u8
-#EXTINF:-1 tvg-id="SPORTV 3" tvg-name="SPORTV 3 SD" tvg-logo="" tvg-chno="488" group-title="SPORTV",SPORTV 3 SD
-https://xflex.top/live/94867658/46nfs2/2025.m3u8
 #EXTINF:-1 tvg-id="sportv-fhd" tvg-name="SPORTV FHD⭐" tvg-logo="" tvg-chno="489" group-title="SPORTV",SPORTV FHD⭐
 https://xflex.top/live/94867658/46nfs2/2034.m3u8
-#EXTINF:-1 tvg-id="SPORTV" tvg-name="SPORTV FHD" tvg-logo="" tvg-chno="490" group-title="SPORTV",SPORTV FHD
-https://xflex.top/live/94867658/46nfs2/2035.m3u8
 #EXTINF:-1 tvg-id="sportv-hd" tvg-name="SPORTV HD⭐" tvg-logo="" tvg-chno="491" group-title="SPORTV",SPORTV HD⭐
 https://xflex.top/live/94867658/46nfs2/2037.m3u8
-#EXTINF:-1 tvg-id="SPORTV" tvg-name="SPORTV HD" tvg-logo="" tvg-chno="492" group-title="SPORTV",SPORTV HD
-https://xflex.top/live/94867658/46nfs2/2038.m3u8
 #EXTINF:-1 tvg-id="sportv-sd" tvg-name="SPORTV SD⭐" tvg-logo="" tvg-chno="493" group-title="SPORTV",SPORTV SD⭐
 https://xflex.top/live/94867658/46nfs2/2039.m3u8
-#EXTINF:-1 tvg-id="SPORTV" tvg-name="SPORTV SD" tvg-logo="" tvg-chno="494" group-title="SPORTV",SPORTV SD
-https://xflex.top/live/94867658/46nfs2/2040.m3u8
 #EXTINF:-1 tvg-id="premiere-2-fhd" tvg-name="PREMIERE 2 FHD⭐" tvg-logo="" tvg-chno="495" group-title="PREMIERE",PREMIERE 2 FHD⭐
 https://xflex.top/live/94867658/46nfs2/1771.m3u8
 #EXTINF:-1 tvg-id="premiere-2-hd" tvg-name="PREMIERE 2 HD⭐" tvg-logo="" tvg-chno="496" group-title="PREMIERE",PREMIERE 2 HD⭐
 https://xflex.top/live/94867658/46nfs2/1773.m3u8
-#EXTINF:-1 tvg-id="premiere-2-hd" tvg-name="PREMIERE 2 HD" tvg-logo="" tvg-chno="497" group-title="PREMIERE",PREMIERE 2 HD
-https://xflex.top/live/94867658/46nfs2/1774.m3u8
 #EXTINF:-1 tvg-id="premiere-2-sd" tvg-name="PREMIERE 2 SD⭐" tvg-logo="" tvg-chno="498" group-title="PREMIERE",PREMIERE 2 SD⭐
 https://xflex.top/live/94867658/46nfs2/1775.m3u8
 #EXTINF:-1 tvg-id="premiere-3-fhd" tvg-name="PREMIERE 3 FHD⭐" tvg-logo="" tvg-chno="499" group-title="PREMIERE",PREMIERE 3 FHD⭐
 https://xflex.top/live/94867658/46nfs2/1776.m3u8
 #EXTINF:-1 tvg-id="premiere-3-hd" tvg-name="PREMIERE 3 HD⭐" tvg-logo="" tvg-chno="500" group-title="PREMIERE",PREMIERE 3 HD⭐
 https://xflex.top/live/94867658/46nfs2/1778.m3u8
-#EXTINF:-1 tvg-id="premiere-3-hd" tvg-name="PREMIERE 3 HD" tvg-logo="" tvg-chno="501" group-title="PREMIERE",PREMIERE 3 HD
-https://xflex.top/live/94867658/46nfs2/1779.m3u8
 #EXTINF:-1 tvg-id="premiere-3-sd" tvg-name="PREMIERE 3 SD⭐" tvg-logo="" tvg-chno="502" group-title="PREMIERE",PREMIERE 3 SD⭐
 https://xflex.top/live/94867658/46nfs2/1780.m3u8
 #EXTINF:-1 tvg-id="premiere-4-fhd" tvg-name="PREMIERE 4 FHD⭐" tvg-logo="" tvg-chno="503" group-title="PREMIERE",PREMIERE 4 FHD⭐
 https://xflex.top/live/94867658/46nfs2/1781.m3u8
 #EXTINF:-1 tvg-id="premiere-4-hd" tvg-name="PREMIERE 4 HD⭐" tvg-logo="" tvg-chno="504" group-title="PREMIERE",PREMIERE 4 HD⭐
 https://xflex.top/live/94867658/46nfs2/1783.m3u8
-#EXTINF:-1 tvg-id="premiere-4-hd" tvg-name="PREMIERE 4 HD" tvg-logo="" tvg-chno="505" group-title="PREMIERE",PREMIERE 4 HD
-https://xflex.top/live/94867658/46nfs2/1784.m3u8
 #EXTINF:-1 tvg-id="premiere-4-sd" tvg-name="PREMIERE 4 SD⭐" tvg-logo="" tvg-chno="506" group-title="PREMIERE",PREMIERE 4 SD⭐
 https://xflex.top/live/94867658/46nfs2/1785.m3u8
 #EXTINF:-1 tvg-id="premiere-5-fhd" tvg-name="PREMIERE 5 FHD⭐" tvg-logo="" tvg-chno="507" group-title="PREMIERE",PREMIERE 5 FHD⭐
 https://xflex.top/live/94867658/46nfs2/1786.m3u8
 #EXTINF:-1 tvg-id="premiere-5-hd" tvg-name="PREMIERE 5 HD⭐" tvg-logo="" tvg-chno="508" group-title="PREMIERE",PREMIERE 5 HD⭐
 https://xflex.top/live/94867658/46nfs2/1788.m3u8
-#EXTINF:-1 tvg-id="premiere-5-hd" tvg-name="PREMIERE 5 HD" tvg-logo="" tvg-chno="509" group-title="PREMIERE",PREMIERE 5 HD
-https://xflex.top/live/94867658/46nfs2/1789.m3u8
 #EXTINF:-1 tvg-id="premiere-5-sd" tvg-name="PREMIERE 5 SD⭐" tvg-logo="" tvg-chno="510" group-title="PREMIERE",PREMIERE 5 SD⭐
 https://xflex.top/live/94867658/46nfs2/1790.m3u8
 #EXTINF:-1 tvg-id="premiere-6-fhd" tvg-name="PREMIERE 6 FHD⭐" tvg-logo="" tvg-chno="511" group-title="PREMIERE",PREMIERE 6 FHD⭐
 https://xflex.top/live/94867658/46nfs2/1791.m3u8
 #EXTINF:-1 tvg-id="premiere-6-hd" tvg-name="PREMIERE 6 HD⭐" tvg-logo="" tvg-chno="512" group-title="PREMIERE",PREMIERE 6 HD⭐
 https://xflex.top/live/94867658/46nfs2/1793.m3u8
-#EXTINF:-1 tvg-id="premiere-6-hd" tvg-name="PREMIERE 6 HD" tvg-logo="" tvg-chno="513" group-title="PREMIERE",PREMIERE 6 HD
-https://xflex.top/live/94867658/46nfs2/1794.m3u8
 #EXTINF:-1 tvg-id="premiere-6-sd" tvg-name="PREMIERE 6 SD⭐" tvg-logo="" tvg-chno="514" group-title="PREMIERE",PREMIERE 6 SD⭐
 https://xflex.top/live/94867658/46nfs2/1795.m3u8
 #EXTINF:-1 tvg-id="premiere-7-fhd" tvg-name="PREMIERE 7 FHD⭐" tvg-logo="" tvg-chno="515" group-title="PREMIERE",PREMIERE 7 FHD⭐
 https://xflex.top/live/94867658/46nfs2/1796.m3u8
 #EXTINF:-1 tvg-id="premiere-7-hd" tvg-name="PREMIERE 7 HD⭐" tvg-logo="" tvg-chno="516" group-title="PREMIERE",PREMIERE 7 HD⭐
 https://xflex.top/live/94867658/46nfs2/1798.m3u8
-#EXTINF:-1 tvg-id="premiere-7-hd" tvg-name="PREMIERE 7 HD" tvg-logo="" tvg-chno="517" group-title="PREMIERE",PREMIERE 7 HD
-https://xflex.top/live/94867658/46nfs2/1799.m3u8
 #EXTINF:-1 tvg-id="premiere-7-sd" tvg-name="PREMIERE 7 SD⭐" tvg-logo="" tvg-chno="518" group-title="PREMIERE",PREMIERE 7 SD⭐
 https://xflex.top/live/94867658/46nfs2/1800.m3u8
 #EXTINF:-1 tvg-id="premiere-clubes-fhd" tvg-name="PREMIERE CLUBES FHD⭐" tvg-logo="" tvg-chno="519" group-title="PREMIERE",PREMIERE CLUBES FHD⭐
 https://xflex.top/live/94867658/46nfs2/1804.m3u8
 #EXTINF:-1 tvg-id="premiere-clubes-hd" tvg-name="PREMIERE CLUBES HD⭐" tvg-logo="" tvg-chno="520" group-title="PREMIERE",PREMIERE CLUBES HD⭐
 https://xflex.top/live/94867658/46nfs2/1806.m3u8
-#EXTINF:-1 tvg-id="premiere-clubes-hd" tvg-name="PREMIERE CLUBES HD" tvg-logo="" tvg-chno="521" group-title="PREMIERE",PREMIERE CLUBES HD
-https://xflex.top/live/94867658/46nfs2/1807.m3u8
 #EXTINF:-1 tvg-id="premiere-clubes-sd" tvg-name="PREMIERE CLUBES SD⭐" tvg-logo="" tvg-chno="522" group-title="PREMIERE",PREMIERE CLUBES SD⭐
 https://xflex.top/live/94867658/46nfs2/1808.m3u8
-#EXTINF:-1 tvg-id="band-sports-hd" tvg-name="BAND SPORTS HD" tvg-logo="" tvg-chno="523" group-title="ESPORTES",BAND SPORTS HD
-https://xflex.top/live/94867658/46nfs2/1048.m3u8
 #EXTINF:-1 tvg-id="combate-hd" tvg-name="COMBATE HD⭐" tvg-logo="" tvg-chno="524" group-title="ESPORTES",COMBATE HD⭐
 https://xflex.top/live/94867658/46nfs2/1122.m3u8
-#EXTINF:-1 tvg-id="combate-hd" tvg-name="COMBATE HD" tvg-logo="" tvg-chno="525" group-title="ESPORTES",COMBATE HD
-https://xflex.top/live/94867658/46nfs2/1123.m3u8
-#EXTINF:-1 tvg-id="fish-tv-fhd" tvg-name="FISH TV FHD" tvg-logo="" tvg-chno="526" group-title="ESPORTES",FISH TV FHD
-https://xflex.top/live/94867658/46nfs2/248868.m3u8
-#EXTINF:-1 tvg-id="fish-tv-hd" tvg-name="FISH TV HD" tvg-logo="" tvg-chno="527" group-title="ESPORTES",FISH TV HD
-https://xflex.top/live/94867658/46nfs2/579450.m3u8
-#EXTINF:-1 tvg-id="fish-tv-sd" tvg-name="FISH TV SD" tvg-logo="" tvg-chno="528" group-title="ESPORTES",FISH TV SD
-https://xflex.top/live/94867658/46nfs2/244961.m3u8
-#EXTINF:-1 tvg-id="ge-tv-hd" tvg-name="GE TV HD" tvg-logo="" tvg-chno="529" group-title="ESPORTES",GE TV HD
-https://xflex.top/live/94867658/46nfs2/1240.ts
-#EXTINF:-1 tvg-id="sportynet-1" tvg-name="SPORTYNET 1" tvg-logo="" tvg-chno="530" group-title="ESPORTES",SPORTYNET 1
-https://xflex.top/live/94867658/46nfs2/2042.m3u8
-#EXTINF:-1 tvg-id="sportynet-2" tvg-name="SPORTYNET 2" tvg-logo="" tvg-chno="531" group-title="ESPORTES",SPORTYNET 2
-https://xflex.top/live/94867658/46nfs2/2043.m3u8
-#EXTINF:-1 tvg-id="sportynet-3" tvg-name="SPORTYNET 3" tvg-logo="" tvg-chno="532" group-title="ESPORTES",SPORTYNET 3
-https://xflex.top/live/94867658/46nfs2/2044.m3u8
-#EXTINF:-1 tvg-id="xsports-hd" tvg-name="XSPORTS HD" tvg-logo="" tvg-chno="533" group-title="ESPORTES",XSPORTS HD
-https://xflex.top/live/94867658/46nfs2/2185.ts
-#EXTINF:-1 tvg-id="caze-tv-01" tvg-name="CAZE TV 01" tvg-logo="" tvg-chno="534" group-title="PAY-PER-VIEW",CAZE TV 01
-https://xflex.top/live/94867658/46nfs2/1092.ts
-#EXTINF:-1 tvg-id="caze-tv-02" tvg-name="CAZE TV 02" tvg-logo="" tvg-chno="535" group-title="PAY-PER-VIEW",CAZE TV 02
-https://xflex.top/live/94867658/46nfs2/1093.ts
-#EXTINF:-1 tvg-id="caze-tv-03" tvg-name="CAZE TV 03" tvg-logo="" tvg-chno="536" group-title="PAY-PER-VIEW",CAZE TV 03
-https://xflex.top/live/94867658/46nfs2/1094.ts
-#EXTINF:-1 tvg-id="Caze TV" tvg-name="CAZE TV 04" tvg-logo="" tvg-chno="537" group-title="PAY-PER-VIEW",CAZE TV 04
-https://xflex.top/live/94867658/46nfs2/1095.ts
-#EXTINF:-1 tvg-id="caze-tv-05" tvg-name="CAZE TV 05" tvg-logo="" tvg-chno="538" group-title="PAY-PER-VIEW",CAZE TV 05
-https://xflex.top/live/94867658/46nfs2/601522.ts
-#EXTINF:-1 tvg-id="caze-tv-06" tvg-name="CAZE TV 06" tvg-logo="" tvg-chno="539" group-title="PAY-PER-VIEW",CAZE TV 06
-https://xflex.top/live/94867658/46nfs2/923903.ts
-#EXTINF:-1 tvg-id="caze-tv-07" tvg-name="CAZE TV 07" tvg-logo="" tvg-chno="540" group-title="PAY-PER-VIEW",CAZE TV 07
-https://xflex.top/live/94867658/46nfs2/346284.ts
-#EXTINF:-1 tvg-id="caze-tv-08" tvg-name="CAZE TV 08" tvg-logo="" tvg-chno="541" group-title="PAY-PER-VIEW",CAZE TV 08
-https://xflex.top/live/94867658/46nfs2/789617.ts
-#EXTINF:-1 tvg-id="180500" tvg-name="DISNEY+ 1 HD" tvg-logo="https://newsodin.com/wp-content/uploads/2023/05/Disney_logo.svg_.png" tvg-chno="542" group-title="PAY-PER-VIEW",DISNEY+ 1 HD
-https://xflex.top/live/94867658/46nfs2/702676.ts
-#EXTINF:-1 tvg-id="180505" tvg-name="DISNEY+ 2 HD" tvg-logo="https://newsodin.com/wp-content/uploads/2023/05/Disney_logo.svg_.png" tvg-chno="543" group-title="PAY-PER-VIEW",DISNEY+ 2 HD
-https://xflex.top/live/94867658/46nfs2/611319.ts
-#EXTINF:-1 tvg-id="180506" tvg-name="DISNEY+ 3 HD" tvg-logo="https://newsodin.com/wp-content/uploads/2023/05/Disney_logo.svg_.png" tvg-chno="544" group-title="PAY-PER-VIEW",DISNEY+ 3 HD
-https://xflex.top/live/94867658/46nfs2/424638.ts
-#EXTINF:-1 tvg-id="180507" tvg-name="DISNEY+ 4 HD" tvg-logo="https://newsodin.com/wp-content/uploads/2023/05/Disney_logo.svg_.png" tvg-chno="545" group-title="PAY-PER-VIEW",DISNEY+ 4 HD
-https://xflex.top/live/94867658/46nfs2/723425.ts
-#EXTINF:-1 tvg-id="180508" tvg-name="DISNEY+ 5 HD" tvg-logo="https://newsodin.com/wp-content/uploads/2023/05/Disney_logo.svg_.png" tvg-chno="546" group-title="PAY-PER-VIEW",DISNEY+ 5 HD
-https://xflex.top/live/94867658/46nfs2/746048.ts
-#EXTINF:-1 tvg-id="180509" tvg-name="DISNEY+ 6 HD" tvg-logo="https://newsodin.com/wp-content/uploads/2023/05/Disney_logo.svg_.png" tvg-chno="547" group-title="PAY-PER-VIEW",DISNEY+ 6 HD
-https://xflex.top/live/94867658/46nfs2/730563.ts
-#EXTINF:-1 tvg-id="180510" tvg-name="DISNEY+ 7 HD" tvg-logo="https://newsodin.com/wp-content/uploads/2023/05/Disney_logo.svg_.png" tvg-chno="548" group-title="PAY-PER-VIEW",DISNEY+ 7 HD
-https://xflex.top/live/94867658/46nfs2/574682.ts
-#EXTINF:-1 tvg-id="180511" tvg-name="DISNEY+ 8 HD" tvg-logo="https://newsodin.com/wp-content/uploads/2023/05/Disney_logo.svg_.png" tvg-chno="549" group-title="PAY-PER-VIEW",DISNEY+ 8 HD
-https://xflex.top/live/94867658/46nfs2/850061.ts
-#EXTINF:-1 tvg-id="180499" tvg-name="DISNEY+ 09 HD" tvg-logo="https://newsodin.com/wp-content/uploads/2023/05/Disney_logo.svg_.png" tvg-chno="550" group-title="PAY-PER-VIEW",DISNEY+ 09 HD
-https://xflex.top/live/94867658/46nfs2/397974.ts
-#EXTINF:-1 tvg-id="180501" tvg-name="DISNEY+ 10 HD" tvg-logo="https://newsodin.com/wp-content/uploads/2023/05/Disney_logo.svg_.png" tvg-chno="551" group-title="PAY-PER-VIEW",DISNEY+ 10 HD
-https://xflex.top/live/94867658/46nfs2/649060.ts
-#EXTINF:-1 tvg-id="180502" tvg-name="DISNEY+ 11 HD" tvg-logo="https://newsodin.com/wp-content/uploads/2023/05/Disney_logo.svg_.png" tvg-chno="552" group-title="PAY-PER-VIEW",DISNEY+ 11 HD
-https://xflex.top/live/94867658/46nfs2/535749.ts
-#EXTINF:-1 tvg-id="180503" tvg-name="DISNEY+ 12 HD" tvg-logo="https://newsodin.com/wp-content/uploads/2023/05/Disney_logo.svg_.png" tvg-chno="553" group-title="PAY-PER-VIEW",DISNEY+ 12 HD
-https://xflex.top/live/94867658/46nfs2/235790.ts
-#EXTINF:-1 tvg-id="180504" tvg-name="DISNEY+ 13 HD" tvg-logo="https://newsodin.com/wp-content/uploads/2023/05/Disney_logo.svg_.png" tvg-chno="554" group-title="PAY-PER-VIEW",DISNEY+ 13 HD
-https://xflex.top/live/94867658/46nfs2/513159.ts
-#EXTINF:-1 tvg-id="formula-1" tvg-name="FORMULA 1" tvg-logo="" tvg-chno="555" group-title="PAY-PER-VIEW",FORMULA 1
-https://xflex.top/live/94867658/46nfs2/1226.ts
-#EXTINF:-1 tvg-id="goat-01" tvg-name="GOAT 01" tvg-logo="" tvg-chno="556" group-title="PAY-PER-VIEW",GOAT 01
-https://xflex.top/live/94867658/46nfs2/1631.ts
-#EXTINF:-1 tvg-id="goat-02" tvg-name="GOAT 02" tvg-logo="" tvg-chno="557" group-title="PAY-PER-VIEW",GOAT 02
-https://xflex.top/live/94867658/46nfs2/1632.ts
-#EXTINF:-1 tvg-id="goat-03" tvg-name="GOAT 03" tvg-logo="" tvg-chno="558" group-title="PAY-PER-VIEW",GOAT 03
-https://xflex.top/live/94867658/46nfs2/1633.ts
-#EXTINF:-1 tvg-id="golf-channel-hd" tvg-name="GOLF CHANNEL HD" tvg-logo="" tvg-chno="559" group-title="PAY-PER-VIEW",GOLF CHANNEL HD
-https://xflex.top/live/94867658/46nfs2/465899.ts
-#EXTINF:-1 tvg-id="nsports-1-hd" tvg-name="NSPORTS 1 HD" tvg-logo="" tvg-chno="560" group-title="PAY-PER-VIEW",NSPORTS 1 HD
-https://xflex.top/live/94867658/46nfs2/2148.m3u8
-#EXTINF:-1 tvg-id="nsports-2-hd" tvg-name="NSPORTS 2 HD" tvg-logo="" tvg-chno="561" group-title="PAY-PER-VIEW",NSPORTS 2 HD
-https://xflex.top/live/94867658/46nfs2/2203.m3u8
-#EXTINF:-1 tvg-id="nsports-3-hd" tvg-name="NSPORTS 3 HD" tvg-logo="" tvg-chno="562" group-title="PAY-PER-VIEW",NSPORTS 3 HD
-https://xflex.top/live/94867658/46nfs2/2204.m3u8
-#EXTINF:-1 tvg-id="paramount-01" tvg-name="PARAMOUNT+ 01" tvg-logo="" tvg-chno="563" group-title="PAY-PER-VIEW",PARAMOUNT+ 01
-https://xflex.top/live/94867658/46nfs2/1759.ts
-#EXTINF:-1 tvg-id="paramount-02" tvg-name="PARAMOUNT+ 02" tvg-logo="" tvg-chno="564" group-title="PAY-PER-VIEW",PARAMOUNT+ 02
-https://xflex.top/live/94867658/46nfs2/1764.ts
-#EXTINF:-1 tvg-id="paramount-03" tvg-name="PARAMOUNT+ 03" tvg-logo="" tvg-chno="565" group-title="PAY-PER-VIEW",PARAMOUNT+ 03
-https://xflex.top/live/94867658/46nfs2/1765.ts
-#EXTINF:-1 tvg-id="paramount-04" tvg-name="PARAMOUNT+ 04" tvg-logo="" tvg-chno="566" group-title="PAY-PER-VIEW",PARAMOUNT+ 04
-https://xflex.top/live/94867658/46nfs2/1766.ts
-#EXTINF:-1 tvg-id="prime-video-01" tvg-name="PRIME VIDEO 01" tvg-logo="" tvg-chno="567" group-title="PAY-PER-VIEW",PRIME VIDEO 01
-https://xflex.top/live/94867658/46nfs2/1813.ts
-#EXTINF:-1 tvg-id="prime-video-02" tvg-name="PRIME VIDEO 02" tvg-logo="" tvg-chno="568" group-title="PAY-PER-VIEW",PRIME VIDEO 02
-https://xflex.top/live/94867658/46nfs2/1814.ts
-#EXTINF:-1 tvg-id="prime-video-03" tvg-name="PRIME VIDEO 03" tvg-logo="" tvg-chno="569" group-title="PAY-PER-VIEW",PRIME VIDEO 03
-https://xflex.top/live/94867658/46nfs2/1815.ts
-#EXTINF:-1 tvg-id="prime-video-04" tvg-name="PRIME VIDEO 04" tvg-logo="" tvg-chno="570" group-title="PAY-PER-VIEW",PRIME VIDEO 04
-https://xflex.top/live/94867658/46nfs2/1816.ts
-#EXTINF:-1 tvg-id="prime-video-05" tvg-name="PRIME VIDEO 05" tvg-logo="" tvg-chno="571" group-title="PAY-PER-VIEW",PRIME VIDEO 05
-https://xflex.top/live/94867658/46nfs2/1817.ts
-#EXTINF:-1 tvg-id="prime-video-06" tvg-name="PRIME VIDEO 06" tvg-logo="" tvg-chno="572" group-title="PAY-PER-VIEW",PRIME VIDEO 06
-https://xflex.top/live/94867658/46nfs2/1818.ts
-#EXTINF:-1 tvg-id="prime-video-07" tvg-name="PRIME VIDEO 07" tvg-logo="" tvg-chno="573" group-title="PAY-PER-VIEW",PRIME VIDEO 07
-https://xflex.top/live/94867658/46nfs2/1819.ts
-#EXTINF:-1 tvg-id="prime-video-08" tvg-name="PRIME VIDEO 08" tvg-logo="" tvg-chno="574" group-title="PAY-PER-VIEW",PRIME VIDEO 08
-https://xflex.top/live/94867658/46nfs2/1820.ts
-#EXTINF:-1 tvg-id="Dazn.br" tvg-name="DAZN 1" tvg-logo="" tvg-chno="575" group-title="DAZN",DAZN 1
-https://xflex.top/live/94867658/46nfs2/1133.m3u8
-#EXTINF:-1 tvg-id="Dazn.br" tvg-name="DAZN 2" tvg-logo="" tvg-chno="576" group-title="DAZN",DAZN 2
-https://xflex.top/live/94867658/46nfs2/1134.m3u8
-#EXTINF:-1 tvg-id="Dazn.br" tvg-name="DAZN 3" tvg-logo="" tvg-chno="577" group-title="DAZN",DAZN 3
-https://xflex.top/live/94867658/46nfs2/1135.m3u8
-#EXTINF:-1 tvg-id="Dazn.br" tvg-name="DAZN 4" tvg-logo="" tvg-chno="578" group-title="DAZN",DAZN 4
-https://xflex.top/live/94867658/46nfs2/1136.m3u8
-#EXTINF:-1 tvg-id="Dazn.br" tvg-name="DAZN 5" tvg-logo="" tvg-chno="579" group-title="DAZN",DAZN 5
-https://xflex.top/live/94867658/46nfs2/1137.m3u8
-#EXTINF:-1 tvg-id="Dazn.br" tvg-name="DAZN 6" tvg-logo="" tvg-chno="580" group-title="DAZN",DAZN 6
-https://xflex.top/live/94867658/46nfs2/1138.m3u8
-#EXTINF:-1 tvg-id="Dazn.br" tvg-name="DAZN 7" tvg-logo="" tvg-chno="581" group-title="DAZN",DAZN 7
-https://xflex.top/live/94867658/46nfs2/1139.m3u8
-#EXTINF:-1 tvg-id="Dazn.br" tvg-name="DAZN 8" tvg-logo="" tvg-chno="582" group-title="DAZN",DAZN 8
-https://xflex.top/live/94867658/46nfs2/1140.m3u8
-#EXTINF:-1 tvg-id="Dazn.br" tvg-name="DAZN 9" tvg-logo="" tvg-chno="583" group-title="DAZN",DAZN 9
-https://xflex.top/live/94867658/46nfs2/1141.m3u8
-#EXTINF:-1 tvg-id="Maxx" tvg-name="MAX 01" tvg-logo="" tvg-chno="584" group-title="MAX",MAX 01
-https://xflex.top/live/94867658/46nfs2/1695.ts
-#EXTINF:-1 tvg-id="Maxx" tvg-name="MAX 02" tvg-logo="" tvg-chno="585" group-title="MAX",MAX 02
-https://xflex.top/live/94867658/46nfs2/1696.ts
-#EXTINF:-1 tvg-id="max-03" tvg-name="MAX 03" tvg-logo="" tvg-chno="586" group-title="MAX",MAX 03
-https://xflex.top/live/94867658/46nfs2/1697.ts
-#EXTINF:-1 tvg-id="max-04" tvg-name="MAX 04" tvg-logo="" tvg-chno="587" group-title="MAX",MAX 04
-https://xflex.top/live/94867658/46nfs2/1698.ts
-#EXTINF:-1 tvg-id="max-05" tvg-name="MAX 05" tvg-logo="" tvg-chno="588" group-title="MAX",MAX 05
-https://xflex.top/live/94867658/46nfs2/1699.ts
-#EXTINF:-1 tvg-id="BAND NEWS" tvg-name="BAND NEWS FHD" tvg-logo="" tvg-chno="589" group-title="NOTICIAS",BAND NEWS FHD
-https://xflex.top/live/94867658/46nfs2/1037.m3u8
-#EXTINF:-1 tvg-id="BAND NEWS" tvg-name="BAND NEWS HD" tvg-logo="" tvg-chno="590" group-title="NOTICIAS",BAND NEWS HD
-https://xflex.top/live/94867658/46nfs2/1039.m3u8
-#EXTINF:-1 tvg-id="BAND NEWS" tvg-name="BAND NEWS SD" tvg-logo="" tvg-chno="591" group-title="NOTICIAS",BAND NEWS SD
-https://xflex.top/live/94867658/46nfs2/1040.m3u8
 #EXTINF:-1 tvg-id="cbn-rj-fhd" tvg-name="CBN RJ FHD⭐" tvg-logo="" tvg-chno="592" group-title="NOTICIAS",CBN RJ FHD⭐
 https://xflex.top/live/94867658/46nfs2/1096.m3u8
 #EXTINF:-1 tvg-id="cbn-rj-hd" tvg-name="CBN RJ HD⭐" tvg-logo="" tvg-chno="593" group-title="NOTICIAS",CBN RJ HD⭐
@@ -1193,236 +767,20 @@ https://xflex.top/live/94867658/46nfs2/1099.m3u8
 https://xflex.top/live/94867658/46nfs2/1100.m3u8
 #EXTINF:-1 tvg-id="cbn-sp-sd" tvg-name="CBN SP SD⭐" tvg-logo="" tvg-chno="597" group-title="NOTICIAS",CBN SP SD⭐
 https://xflex.top/live/94867658/46nfs2/1101.m3u8
-#EXTINF:-1 tvg-id="CNN BRASIL" tvg-name="CNN BRASIL FHD" tvg-logo="" tvg-chno="598" group-title="NOTICIAS",CNN BRASIL FHD
-https://xflex.top/live/94867658/46nfs2/1115.m3u8
-#EXTINF:-1 tvg-id="CNN BRASIL" tvg-name="CNN BRASIL HD" tvg-logo="" tvg-chno="599" group-title="NOTICIAS",CNN BRASIL HD
-https://xflex.top/live/94867658/46nfs2/1116.m3u8
-#EXTINF:-1 tvg-id="CNN BRASIL" tvg-name="CNN BRASIL SD" tvg-logo="" tvg-chno="600" group-title="NOTICIAS",CNN BRASIL SD
-https://xflex.top/live/94867658/46nfs2/1118.m3u8
 #EXTINF:-1 tvg-id="globo-news-fhd" tvg-name="GLOBO NEWS FHD⭐" tvg-logo="" tvg-chno="601" group-title="NOTICIAS",GLOBO NEWS FHD⭐
 https://xflex.top/live/94867658/46nfs2/1275.m3u8
-#EXTINF:-1 tvg-id="GLOBONEWS" tvg-name="GLOBO NEWS FHD" tvg-logo="" tvg-chno="602" group-title="NOTICIAS",GLOBO NEWS FHD
-https://xflex.top/live/94867658/46nfs2/1276.m3u8
 #EXTINF:-1 tvg-id="globo-news-hd" tvg-name="GLOBO NEWS HD⭐" tvg-logo="" tvg-chno="603" group-title="NOTICIAS",GLOBO NEWS HD⭐
 https://xflex.top/live/94867658/46nfs2/1278.m3u8
-#EXTINF:-1 tvg-id="GLOBONEWS" tvg-name="GLOBO NEWS HD" tvg-logo="" tvg-chno="604" group-title="NOTICIAS",GLOBO NEWS HD
-https://xflex.top/live/94867658/46nfs2/1279.m3u8
 #EXTINF:-1 tvg-id="globo-news-sd" tvg-name="GLOBO NEWS SD⭐" tvg-logo="" tvg-chno="605" group-title="NOTICIAS",GLOBO NEWS SD⭐
 https://xflex.top/live/94867658/46nfs2/1280.m3u8
-#EXTINF:-1 tvg-id="GLOBONEWS" tvg-name="GLOBO NEWS SD" tvg-logo="" tvg-chno="606" group-title="NOTICIAS",GLOBO NEWS SD
-https://xflex.top/live/94867658/46nfs2/1281.m3u8
-#EXTINF:-1 tvg-id="JOVEM PAN NEWS" tvg-name="JOVEM PAN NEWS FHD" tvg-logo="" tvg-chno="607" group-title="NOTICIAS",JOVEM PAN NEWS FHD
-https://xflex.top/live/94867658/46nfs2/1680.m3u8
-#EXTINF:-1 tvg-id="JOVEM PAN NEWS" tvg-name="JOVEM PAN NEWS HD" tvg-logo="" tvg-chno="608" group-title="NOTICIAS",JOVEM PAN NEWS HD
-https://xflex.top/live/94867658/46nfs2/1681.m3u8
-#EXTINF:-1 tvg-id="JOVEM PAN NEWS" tvg-name="JOVEM PAN NEWS SD" tvg-logo="" tvg-chno="609" group-title="NOTICIAS",JOVEM PAN NEWS SD
-https://xflex.top/live/94867658/46nfs2/1682.m3u8
-#EXTINF:-1 tvg-id="RECORD NEWS" tvg-name="RECORD NEWS FHD" tvg-logo="" tvg-chno="610" group-title="NOTICIAS",RECORD NEWS FHD
-https://xflex.top/live/94867658/46nfs2/1921.m3u8
-#EXTINF:-1 tvg-id="RECORD NEWS" tvg-name="RECORD NEWS HD" tvg-logo="" tvg-chno="611" group-title="NOTICIAS",RECORD NEWS HD
-https://xflex.top/live/94867658/46nfs2/1922.m3u8
-#EXTINF:-1 tvg-id="RECORD NEWS" tvg-name="RECORD NEWS SD" tvg-logo="" tvg-chno="612" group-title="NOTICIAS",RECORD NEWS SD
-https://xflex.top/live/94867658/46nfs2/1923.m3u8
-#EXTINF:-1 tvg-id="SBT NEWS HD" tvg-name="SBT NEWS FHD" tvg-logo="" tvg-chno="613" group-title="NOTICIAS",SBT NEWS FHD
-https://xflex.top/live/94867658/46nfs2/1968.ts
-#EXTINF:-1 tvg-id="SBT NEWS HD" tvg-name="SBT NEWS HD" tvg-logo="" tvg-chno="614" group-title="NOTICIAS",SBT NEWS HD
-https://xflex.top/live/94867658/46nfs2/1969.ts
-#EXTINF:-1 tvg-id="record-tv-bahia-fhd" tvg-name="RECORD TV BAHIA FHD" tvg-logo="" tvg-chno="615" group-title="RECORD",RECORD TV BAHIA FHD
-https://xflex.top/live/94867658/46nfs2/1924.m3u8
-#EXTINF:-1 tvg-id="record-tv-bahia-hd" tvg-name="RECORD TV BAHIA HD" tvg-logo="" tvg-chno="616" group-title="RECORD",RECORD TV BAHIA HD
-https://xflex.top/live/94867658/46nfs2/1925.m3u8
-#EXTINF:-1 tvg-id="record-tv-bauru-fhd" tvg-name="RECORD TV BAURU FHD" tvg-logo="" tvg-chno="617" group-title="RECORD",RECORD TV BAURU FHD
-https://xflex.top/live/94867658/46nfs2/1926.m3u8
-#EXTINF:-1 tvg-id="record-tv-bauru-hd" tvg-name="RECORD TV BAURU HD" tvg-logo="" tvg-chno="618" group-title="RECORD",RECORD TV BAURU HD
-https://xflex.top/live/94867658/46nfs2/1927.m3u8
-#EXTINF:-1 tvg-id="record-tv-belem-fhd" tvg-name="RECORD TV BELEM FHD" tvg-logo="" tvg-chno="619" group-title="RECORD",RECORD TV BELEM FHD
-https://xflex.top/live/94867658/46nfs2/1928.m3u8
-#EXTINF:-1 tvg-id="record-tv-belem-hd" tvg-name="RECORD TV BELEM HD" tvg-logo="" tvg-chno="620" group-title="RECORD",RECORD TV BELEM HD
-https://xflex.top/live/94867658/46nfs2/1929.m3u8
-#EXTINF:-1 tvg-id="record-tv-bras-lia-fhd" tvg-name="RECORD TV BRASÍLIA FHD" tvg-logo="" tvg-chno="621" group-title="RECORD",RECORD TV BRASÍLIA FHD
-https://xflex.top/live/94867658/46nfs2/1930.m3u8
-#EXTINF:-1 tvg-id="record-tv-bras-lia-hd" tvg-name="RECORD TV BRASÍLIA HD" tvg-logo="" tvg-chno="622" group-title="RECORD",RECORD TV BRASÍLIA HD
-https://xflex.top/live/94867658/46nfs2/1931.m3u8
-#EXTINF:-1 tvg-id="record-tv-cabralia-fhd" tvg-name="RECORD TV CABRALIA FHD" tvg-logo="" tvg-chno="623" group-title="RECORD",RECORD TV CABRALIA FHD
-https://xflex.top/live/94867658/46nfs2/1932.m3u8
-#EXTINF:-1 tvg-id="record-tv-cabralia-hd" tvg-name="RECORD TV CABRALIA HD" tvg-logo="" tvg-chno="624" group-title="RECORD",RECORD TV CABRALIA HD
-https://xflex.top/live/94867658/46nfs2/1933.m3u8
-#EXTINF:-1 tvg-id="record-tv-sp-fhd" tvg-name="RECORD TV SP FHD" tvg-logo="" tvg-chno="625" group-title="RECORD",RECORD TV SP FHD
-https://xflex.top/live/94867658/46nfs2/1935.m3u8
-#EXTINF:-1 tvg-id="record-tv-sp-hd" tvg-name="RECORD TV SP HD" tvg-logo="" tvg-chno="626" group-title="RECORD",RECORD TV SP HD
-https://xflex.top/live/94867658/46nfs2/1937.m3u8
-#EXTINF:-1 tvg-id="record-tv-sp-sd" tvg-name="RECORD TV SP SD" tvg-logo="" tvg-chno="627" group-title="RECORD",RECORD TV SP SD
-https://xflex.top/live/94867658/46nfs2/1938.m3u8
-#EXTINF:-1 tvg-id="CINE SKY" tvg-name="CINE SKY 01" tvg-logo="https://img.njkgr.xyz/cinesky.png" tvg-chno="628" group-title="CINE SKY",CINE SKY 01
-https://xflex.top/live/94867658/46nfs2/1102.m3u8
-#EXTINF:-1 tvg-id="CINE SKY" tvg-name="CINE SKY 02" tvg-logo="https://img.njkgr.xyz/cinesky.png" tvg-chno="629" group-title="CINE SKY",CINE SKY 02
-https://xflex.top/live/94867658/46nfs2/1103.m3u8
-#EXTINF:-1 tvg-id="CINE SKY" tvg-name="CINE SKY 03" tvg-logo="https://img.njkgr.xyz/cinesky.png" tvg-chno="630" group-title="CINE SKY",CINE SKY 03
-https://xflex.top/live/94867658/46nfs2/1104.m3u8
-#EXTINF:-1 tvg-id="CINE SKY" tvg-name="CINE SKY 04" tvg-logo="https://img.njkgr.xyz/cinesky.png" tvg-chno="631" group-title="CINE SKY",CINE SKY 04
-https://xflex.top/live/94867658/46nfs2/1105.m3u8
-#EXTINF:-1 tvg-id="CINE SKY" tvg-name="CINE SKY 05" tvg-logo="https://img.njkgr.xyz/cinesky.png" tvg-chno="632" group-title="CINE SKY",CINE SKY 05
-https://xflex.top/live/94867658/46nfs2/1106.m3u8
-#EXTINF:-1 tvg-id="CINE SKY" tvg-name="CINE SKY 06" tvg-logo="https://img.njkgr.xyz/cinesky.png" tvg-chno="633" group-title="CINE SKY",CINE SKY 06
-https://xflex.top/live/94867658/46nfs2/1107.m3u8
-#EXTINF:-1 tvg-id="CINE SKY" tvg-name="CINE SKY 09" tvg-logo="https://img.njkgr.xyz/cinesky.png" tvg-chno="634" group-title="CINE SKY",CINE SKY 09
-https://xflex.top/live/94867658/46nfs2/1110.m3u8
-#EXTINF:-1 tvg-id="HBO2" tvg-name="HBO 2 FHD" tvg-logo="" tvg-chno="635" group-title="HBO",HBO 2 FHD
-https://xflex.top/live/94867658/46nfs2/1638.m3u8
-#EXTINF:-1 tvg-id="HBO2" tvg-name="HBO 2 HD" tvg-logo="" tvg-chno="636" group-title="HBO",HBO 2 HD
-https://xflex.top/live/94867658/46nfs2/1640.m3u8
-#EXTINF:-1 tvg-id="HBO2" tvg-name="HBO 2 SD" tvg-logo="" tvg-chno="637" group-title="HBO",HBO 2 SD
-https://xflex.top/live/94867658/46nfs2/1641.m3u8
-#EXTINF:-1 tvg-id="HBO Family" tvg-name="HBO FAMILY FHD" tvg-logo="" tvg-chno="638" group-title="HBO",HBO FAMILY FHD
-https://xflex.top/live/94867658/46nfs2/1642.m3u8
-#EXTINF:-1 tvg-id="HBO Family" tvg-name="HBO FAMILY HD" tvg-logo="" tvg-chno="639" group-title="HBO",HBO FAMILY HD
-https://xflex.top/live/94867658/46nfs2/1644.m3u8
-#EXTINF:-1 tvg-id="HBO Family" tvg-name="HBO FAMILY SD" tvg-logo="" tvg-chno="640" group-title="HBO",HBO FAMILY SD
-https://xflex.top/live/94867658/46nfs2/1645.m3u8
-#EXTINF:-1 tvg-id="HBO" tvg-name="HBO FHD" tvg-logo="" tvg-chno="641" group-title="HBO",HBO FHD
-https://xflex.top/live/94867658/46nfs2/1646.m3u8
-#EXTINF:-1 tvg-id="HBO" tvg-name="HBO HD" tvg-logo="" tvg-chno="642" group-title="HBO",HBO HD
-https://xflex.top/live/94867658/46nfs2/1648.m3u8
-#EXTINF:-1 tvg-id="HBO Mundi" tvg-name="HBO MUNDI FHD" tvg-logo="" tvg-chno="643" group-title="HBO",HBO MUNDI FHD
-https://xflex.top/live/94867658/46nfs2/1649.m3u8
-#EXTINF:-1 tvg-id="HBO Mundi" tvg-name="HBO MUNDI HD" tvg-logo="" tvg-chno="644" group-title="HBO",HBO MUNDI HD
-https://xflex.top/live/94867658/46nfs2/1651.m3u8
-#EXTINF:-1 tvg-id="HBO Mundi" tvg-name="HBO MUNDI SD" tvg-logo="" tvg-chno="645" group-title="HBO",HBO MUNDI SD
-https://xflex.top/live/94867658/46nfs2/1652.m3u8
-#EXTINF:-1 tvg-id="HBO Pop" tvg-name="HBO POP FHD" tvg-logo="" tvg-chno="646" group-title="HBO",HBO POP FHD
-https://xflex.top/live/94867658/46nfs2/1653.m3u8
-#EXTINF:-1 tvg-id="HBO Pop" tvg-name="HBO POP HD" tvg-logo="" tvg-chno="647" group-title="HBO",HBO POP HD
-https://xflex.top/live/94867658/46nfs2/1655.m3u8
-#EXTINF:-1 tvg-id="HBO Pop" tvg-name="HBO POP SD" tvg-logo="" tvg-chno="648" group-title="HBO",HBO POP SD
-https://xflex.top/live/94867658/46nfs2/1656.m3u8
-#EXTINF:-1 tvg-id="HBO" tvg-name="HBO SD" tvg-logo="" tvg-chno="649" group-title="HBO",HBO SD
-https://xflex.top/live/94867658/46nfs2/1657.m3u8
-#EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO SIGNATURE FHD" tvg-logo="" tvg-chno="650" group-title="HBO",HBO SIGNATURE FHD
-https://xflex.top/live/94867658/46nfs2/1658.m3u8
-#EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO SIGNATURE HD" tvg-logo="" tvg-chno="651" group-title="HBO",HBO SIGNATURE HD
-https://xflex.top/live/94867658/46nfs2/1660.m3u8
-#EXTINF:-1 tvg-id="HBO Signature" tvg-name="HBO SIGNATURE SD" tvg-logo="" tvg-chno="652" group-title="HBO",HBO SIGNATURE SD
-https://xflex.top/live/94867658/46nfs2/1661.m3u8
-#EXTINF:-1 tvg-id="HBO Xtreme" tvg-name="HBO XTREME FHD" tvg-logo="" tvg-chno="653" group-title="HBO",HBO XTREME FHD
-https://xflex.top/live/94867658/46nfs2/1663.m3u8
-#EXTINF:-1 tvg-id="HBO Xtreme" tvg-name="HBO XTREME HD" tvg-logo="" tvg-chno="654" group-title="HBO",HBO XTREME HD
-https://xflex.top/live/94867658/46nfs2/1665.m3u8
-#EXTINF:-1 tvg-id="HBO Xtreme" tvg-name="HBO XTREME SD" tvg-logo="" tvg-chno="655" group-title="HBO",HBO XTREME SD
-https://xflex.top/live/94867658/46nfs2/1666.m3u8
-#EXTINF:-1 tvg-id="HBO" tvg-name="HBO+ FHD" tvg-logo="" tvg-chno="656" group-title="HBO",HBO+ FHD
-https://xflex.top/live/94867658/46nfs2/1668.m3u8
-#EXTINF:-1 tvg-id="HBO+" tvg-name="HBO+ HD" tvg-logo="" tvg-chno="657" group-title="HBO",HBO+ HD
-https://xflex.top/live/94867658/46nfs2/1670.m3u8
-#EXTINF:-1 tvg-id="HBO" tvg-name="HBO+ SD" tvg-logo="" tvg-chno="658" group-title="HBO",HBO+ SD
-https://xflex.top/live/94867658/46nfs2/1671.m3u8
-#EXTINF:-1 tvg-id="TELECINE ACTION" tvg-name="TELECINE ACTION FHD" tvg-logo="" tvg-chno="659" group-title="TELECINE",TELECINE ACTION FHD
-https://xflex.top/live/94867658/46nfs2/2052.m3u8
-#EXTINF:-1 tvg-id="TELECINE ACTION" tvg-name="TELECINE ACTION HD" tvg-logo="" tvg-chno="660" group-title="TELECINE",TELECINE ACTION HD
-https://xflex.top/live/94867658/46nfs2/2054.m3u8
-#EXTINF:-1 tvg-id="TELECINE ACTION" tvg-name="TELECINE ACTION SD" tvg-logo="" tvg-chno="661" group-title="TELECINE",TELECINE ACTION SD
-https://xflex.top/live/94867658/46nfs2/2055.m3u8
-#EXTINF:-1 tvg-id="TELECINE CULT" tvg-name="TELECINE CULT FHD" tvg-logo="" tvg-chno="662" group-title="TELECINE",TELECINE CULT FHD
-https://xflex.top/live/94867658/46nfs2/2057.m3u8
-#EXTINF:-1 tvg-id="TELECINE CULT" tvg-name="TELECINE CULT HD" tvg-logo="" tvg-chno="663" group-title="TELECINE",TELECINE CULT HD
-https://xflex.top/live/94867658/46nfs2/2059.m3u8
-#EXTINF:-1 tvg-id="TELECINE CULT" tvg-name="TELECINE CULT SD" tvg-logo="" tvg-chno="664" group-title="TELECINE",TELECINE CULT SD
-https://xflex.top/live/94867658/46nfs2/2060.m3u8
-#EXTINF:-1 tvg-id="TELECINE FUN" tvg-name="TELECINE FUN FHD" tvg-logo="" tvg-chno="665" group-title="TELECINE",TELECINE FUN FHD
-https://xflex.top/live/94867658/46nfs2/2061.m3u8
-#EXTINF:-1 tvg-id="TELECINE FUN" tvg-name="TELECINE FUN HD" tvg-logo="" tvg-chno="666" group-title="TELECINE",TELECINE FUN HD
-https://xflex.top/live/94867658/46nfs2/2063.m3u8
-#EXTINF:-1 tvg-id="TELECINE FUN" tvg-name="TELECINE FUN SD" tvg-logo="" tvg-chno="667" group-title="TELECINE",TELECINE FUN SD
-https://xflex.top/live/94867658/46nfs2/2064.m3u8
-#EXTINF:-1 tvg-id="TELECINE PIPOCA" tvg-name="TELECINE PIPOCA FHD" tvg-logo="" tvg-chno="668" group-title="TELECINE",TELECINE PIPOCA FHD
-https://xflex.top/live/94867658/46nfs2/2065.m3u8
-#EXTINF:-1 tvg-id="TELECINE PIPOCA" tvg-name="TELECINE PIPOCA HD" tvg-logo="" tvg-chno="669" group-title="TELECINE",TELECINE PIPOCA HD
-https://xflex.top/live/94867658/46nfs2/2067.m3u8
-#EXTINF:-1 tvg-id="TELECINE PIPOCA" tvg-name="TELECINE PIPOCA SD" tvg-logo="" tvg-chno="670" group-title="TELECINE",TELECINE PIPOCA SD
-https://xflex.top/live/94867658/46nfs2/2068.m3u8
-#EXTINF:-1 tvg-id="TELECINE PREMIUM" tvg-name="TELECINE PREMIUM FHD" tvg-logo="" tvg-chno="671" group-title="TELECINE",TELECINE PREMIUM FHD
-https://xflex.top/live/94867658/46nfs2/2070.m3u8
-#EXTINF:-1 tvg-id="TELECINE PREMIUM" tvg-name="TELECINE PREMIUM HD" tvg-logo="" tvg-chno="672" group-title="TELECINE",TELECINE PREMIUM HD
-https://xflex.top/live/94867658/46nfs2/2072.m3u8
-#EXTINF:-1 tvg-id="TELECINE PREMIUM" tvg-name="TELECINE PREMIUM SD" tvg-logo="" tvg-chno="673" group-title="TELECINE",TELECINE PREMIUM SD
-https://xflex.top/live/94867658/46nfs2/2073.m3u8
-#EXTINF:-1 tvg-id="TELECINE TOUCH" tvg-name="TELECINE TOUCH FHD" tvg-logo="" tvg-chno="674" group-title="TELECINE",TELECINE TOUCH FHD
-https://xflex.top/live/94867658/46nfs2/2075.m3u8
-#EXTINF:-1 tvg-id="TELECINE TOUCH" tvg-name="TELECINE TOUCH HD" tvg-logo="" tvg-chno="675" group-title="TELECINE",TELECINE TOUCH HD
-https://xflex.top/live/94867658/46nfs2/2077.m3u8
-#EXTINF:-1 tvg-id="TELECINE TOUCH" tvg-name="TELECINE TOUCH SD" tvg-logo="" tvg-chno="676" group-title="TELECINE",TELECINE TOUCH SD
-https://xflex.top/live/94867658/46nfs2/2078.m3u8
-#EXTINF:-1 tvg-id="br#rede-globo" tvg-name="AGRO MAIS HD" tvg-logo="https://img.njkgr.xyz/agromais.png" tvg-chno="677" group-title="FILMES E SERIES",AGRO MAIS HD
-https://xflex.top/live/94867658/46nfs2/1009.m3u8
-#EXTINF:-1 tvg-id="AMC HD" tvg-name="AMC FHD" tvg-logo="" tvg-chno="678" group-title="FILMES E SERIES",AMC FHD
-https://xflex.top/live/94867658/46nfs2/1011.m3u8
-#EXTINF:-1 tvg-id="AMC HD" tvg-name="AMC H265/HEVC" tvg-logo="" tvg-chno="679" group-title="FILMES E SERIES",AMC H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1012.m3u8
-#EXTINF:-1 tvg-id="AMC HD" tvg-name="AMC HD" tvg-logo="" tvg-chno="680" group-title="FILMES E SERIES",AMC HD
-https://xflex.top/live/94867658/46nfs2/1013.m3u8
-#EXTINF:-1 tvg-id="AMC HD" tvg-name="AMC SD" tvg-logo="" tvg-chno="681" group-title="FILMES E SERIES",AMC SD
-https://xflex.top/live/94867658/46nfs2/1014.m3u8
-#EXTINF:-1 tvg-id="amc-s-ries-hd" tvg-name="AMC SÉRIES HD" tvg-logo="" tvg-chno="682" group-title="FILMES E SERIES",AMC SÉRIES HD
-https://xflex.top/live/94867658/46nfs2/1015.m3u8
-#EXTINF:-1 tvg-id="AXN" tvg-name="AXN FHD" tvg-logo="" tvg-chno="683" group-title="FILMES E SERIES",AXN FHD
-https://xflex.top/live/94867658/46nfs2/1024.m3u8
-#EXTINF:-1 tvg-id="AXN" tvg-name="AXN HD" tvg-logo="" tvg-chno="684" group-title="FILMES E SERIES",AXN HD
-https://xflex.top/live/94867658/46nfs2/1026.m3u8
-#EXTINF:-1 tvg-id="AXN" tvg-name="AXN SD" tvg-logo="" tvg-chno="685" group-title="FILMES E SERIES",AXN SD
-https://xflex.top/live/94867658/46nfs2/1027.m3u8
 #EXTINF:-1 tvg-id="bis-fhd" tvg-name="BIS FHD⭐" tvg-logo="" tvg-chno="686" group-title="FILMES E SERIES",BIS FHD⭐
 https://xflex.top/live/94867658/46nfs2/1054.m3u8
-#EXTINF:-1 tvg-id="BIS HD" tvg-name="BIS H265/HEVC" tvg-logo="" tvg-chno="687" group-title="FILMES E SERIES",BIS H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1056.m3u8
-#EXTINF:-1 tvg-id="BIS HD" tvg-name="BIS HD" tvg-logo="" tvg-chno="688" group-title="FILMES E SERIES",BIS HD
-https://xflex.top/live/94867658/46nfs2/1058.m3u8
 #EXTINF:-1 tvg-id="bis-sd" tvg-name="BIS SD⭐" tvg-logo="" tvg-chno="689" group-title="FILMES E SERIES",BIS SD⭐
 https://xflex.top/live/94867658/46nfs2/1059.m3u8
-#EXTINF:-1 tvg-id="BIS HD" tvg-name="BIS SD" tvg-logo="" tvg-chno="690" group-title="FILMES E SERIES",BIS SD
-https://xflex.top/live/94867658/46nfs2/1060.m3u8
-#EXTINF:-1 tvg-id="CANAL BRASIL HD" tvg-name="CANAL BRASIL FHD" tvg-logo="" tvg-chno="691" group-title="FILMES E SERIES",CANAL BRASIL FHD
-https://xflex.top/live/94867658/46nfs2/1068.m3u8
-#EXTINF:-1 tvg-id="CANAL BRASIL HD" tvg-name="CANAL BRASIL HD" tvg-logo="" tvg-chno="692" group-title="FILMES E SERIES",CANAL BRASIL HD
-https://xflex.top/live/94867658/46nfs2/1070.m3u8
-#EXTINF:-1 tvg-id="CANAL BRASIL HD" tvg-name="CANAL BRASIL SD" tvg-logo="" tvg-chno="693" group-title="FILMES E SERIES",CANAL BRASIL SD
-https://xflex.top/live/94867658/46nfs2/1072.m3u8
-#EXTINF:-1 tvg-id="CINE SKY" tvg-name="CINE SKY 07" tvg-logo="https://img.njkgr.xyz/cinesky.png" tvg-chno="694" group-title="FILMES E SERIES",CINE SKY 07
-https://xflex.top/live/94867658/46nfs2/1108.m3u8
-#EXTINF:-1 tvg-id="CINE SKY" tvg-name="CINE SKY 08" tvg-logo="https://img.njkgr.xyz/cinesky.png" tvg-chno="695" group-title="FILMES E SERIES",CINE SKY 08
-https://xflex.top/live/94867658/46nfs2/1109.m3u8
-#EXTINF:-1 tvg-id="CINEMAX HD" tvg-name="CINEMAX FHD" tvg-logo="" tvg-chno="696" group-title="FILMES E SERIES",CINEMAX FHD
-https://xflex.top/live/94867658/46nfs2/1111.m3u8
-#EXTINF:-1 tvg-id="CINEMAX HD" tvg-name="CINEMAX H265/HEVC" tvg-logo="" tvg-chno="697" group-title="FILMES E SERIES",CINEMAX H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1112.m3u8
-#EXTINF:-1 tvg-id="CINEMAX HD" tvg-name="CINEMAX HD" tvg-logo="" tvg-chno="698" group-title="FILMES E SERIES",CINEMAX HD
-https://xflex.top/live/94867658/46nfs2/1113.m3u8
-#EXTINF:-1 tvg-id="CINEMAX HD" tvg-name="CINEMAX SD" tvg-logo="" tvg-chno="699" group-title="FILMES E SERIES",CINEMAX SD
-https://xflex.top/live/94867658/46nfs2/1114.m3u8
-#EXTINF:-1 tvg-id="CNN BRASIL" tvg-name="CNN BRASIL MONEY FHD" tvg-logo="" tvg-chno="700" group-title="FILMES E SERIES",CNN BRASIL MONEY FHD
-https://xflex.top/live/94867658/46nfs2/1117.ts
-#EXTINF:-1 tvg-id="CNN BRASIL" tvg-name="CNN BRASIL UHD 4K" tvg-logo="" tvg-chno="701" group-title="FILMES E SERIES",CNN BRASIL UHD 4K
-https://xflex.top/live/94867658/46nfs2/1119.m3u8
 #EXTINF:-1 tvg-id="combate-fhd" tvg-name="COMBATE FHD⭐" tvg-logo="" tvg-chno="702" group-title="FILMES E SERIES",COMBATE FHD⭐
 https://xflex.top/live/94867658/46nfs2/1120.m3u8
 #EXTINF:-1 tvg-id="combate-sd" tvg-name="COMBATE SD⭐" tvg-logo="" tvg-chno="703" group-title="FILMES E SERIES",COMBATE SD⭐
 https://xflex.top/live/94867658/46nfs2/1124.m3u8
-#EXTINF:-1 tvg-id="FILM & ARTS" tvg-name="FILM & ARTS FHD" tvg-logo="" tvg-chno="704" group-title="FILMES E SERIES",FILM & ARTS FHD
-https://xflex.top/live/94867658/46nfs2/1218.m3u8
-#EXTINF:-1 tvg-id="FILM & ARTS" tvg-name="FILM & ARTS HD" tvg-logo="" tvg-chno="705" group-title="FILMES E SERIES",FILM & ARTS HD
-https://xflex.top/live/94867658/46nfs2/1219.m3u8
-#EXTINF:-1 tvg-id="FILM & ARTS" tvg-name="FILM & ARTS SD" tvg-logo="" tvg-chno="706" group-title="FILMES E SERIES",FILM & ARTS SD
-https://xflex.top/live/94867658/46nfs2/1220.m3u8
-#EXTINF:-1 tvg-id="globo-play-novelas-fhd" tvg-name="GLOBO PLAY NOVELAS FHD" tvg-logo="" tvg-chno="707" group-title="FILMES E SERIES",GLOBO PLAY NOVELAS FHD
-https://xflex.top/live/94867658/46nfs2/2207.m3u8
-#EXTINF:-1 tvg-id="globo-play-novelas-hd" tvg-name="GLOBO PLAY NOVELAS HD" tvg-logo="" tvg-chno="708" group-title="FILMES E SERIES",GLOBO PLAY NOVELAS HD
-https://xflex.top/live/94867658/46nfs2/2208.m3u8
-#EXTINF:-1 tvg-id="globo-play-novelas-sd" tvg-name="GLOBO PLAY NOVELAS SD" tvg-logo="" tvg-chno="709" group-title="FILMES E SERIES",GLOBO PLAY NOVELAS SD
-https://xflex.top/live/94867658/46nfs2/2209.m3u8
-#EXTINF:-1 tvg-id="MEGAPIX HD" tvg-name="MEGAPIX FHD" tvg-logo="" tvg-chno="710" group-title="FILMES E SERIES",MEGAPIX FHD
-https://xflex.top/live/94867658/46nfs2/1712.m3u8
-#EXTINF:-1 tvg-id="MEGAPIX HD" tvg-name="MEGAPIX HD" tvg-logo="" tvg-chno="711" group-title="FILMES E SERIES",MEGAPIX HD
-https://xflex.top/live/94867658/46nfs2/1714.m3u8
-#EXTINF:-1 tvg-id="MEGAPIX HD" tvg-name="MEGAPIX SD" tvg-logo="" tvg-chno="712" group-title="FILMES E SERIES",MEGAPIX SD
-https://xflex.top/live/94867658/46nfs2/1715.m3u8
 #EXTINF:-1 tvg-id="off-fhd" tvg-name="OFF FHD⭐" tvg-logo="" tvg-chno="713" group-title="FILMES E SERIES",OFF FHD⭐
 https://xflex.top/live/94867658/46nfs2/1751.m3u8
 #EXTINF:-1 tvg-id="off-hd" tvg-name="OFF HD⭐" tvg-logo="" tvg-chno="714" group-title="FILMES E SERIES",OFF HD⭐
@@ -1431,506 +789,26 @@ https://xflex.top/live/94867658/46nfs2/1753.m3u8
 https://xflex.top/live/94867658/46nfs2/1754.m3u8
 #EXTINF:-1 tvg-id="off-sd" tvg-name="OFF SD⭐" tvg-logo="" tvg-chno="716" group-title="FILMES E SERIES",OFF SD⭐
 https://xflex.top/live/94867658/46nfs2/1755.m3u8
-#EXTINF:-1 tvg-id="SONY CHANNEL" tvg-name="SONY FHD" tvg-logo="" tvg-chno="717" group-title="FILMES E SERIES",SONY FHD
-https://xflex.top/live/94867658/46nfs2/2003.m3u8
-#EXTINF:-1 tvg-id="SONY CHANNEL" tvg-name="SONY HD" tvg-logo="" tvg-chno="718" group-title="FILMES E SERIES",SONY HD
-https://xflex.top/live/94867658/46nfs2/2005.m3u8
-#EXTINF:-1 tvg-id="SONY CHANNEL" tvg-name="SONY SD" tvg-logo="" tvg-chno="719" group-title="FILMES E SERIES",SONY SD
-https://xflex.top/live/94867658/46nfs2/2006.m3u8
-#EXTINF:-1 tvg-id="SPACE HD" tvg-name="SPACE FHD" tvg-logo="" tvg-chno="720" group-title="FILMES E SERIES",SPACE FHD
-https://xflex.top/live/94867658/46nfs2/2007.m3u8
-#EXTINF:-1 tvg-id="SPACE HD" tvg-name="SPACE HD" tvg-logo="" tvg-chno="721" group-title="FILMES E SERIES",SPACE HD
-https://xflex.top/live/94867658/46nfs2/2009.m3u8
-#EXTINF:-1 tvg-id="SPACE HD" tvg-name="SPACE SD" tvg-logo="" tvg-chno="722" group-title="FILMES E SERIES",SPACE SD
-https://xflex.top/live/94867658/46nfs2/2010.m3u8
-#EXTINF:-1 tvg-id="UNIVERSAL TV HD" tvg-name="STUDIO UNIVERSAL FHD" tvg-logo="" tvg-chno="723" group-title="FILMES E SERIES",STUDIO UNIVERSAL FHD
-https://xflex.top/live/94867658/46nfs2/2045.m3u8
-#EXTINF:-1 tvg-id="STUDIO UNIVERSAL HD" tvg-name="STUDIO UNIVERSAL HD" tvg-logo="" tvg-chno="724" group-title="FILMES E SERIES",STUDIO UNIVERSAL HD
-https://xflex.top/live/94867658/46nfs2/2047.m3u8
-#EXTINF:-1 tvg-id="UNIVERSAL TV HD" tvg-name="STUDIO UNIVERSAL SD" tvg-logo="" tvg-chno="725" group-title="FILMES E SERIES",STUDIO UNIVERSAL SD
-https://xflex.top/live/94867658/46nfs2/2048.m3u8
-#EXTINF:-1 tvg-id="TCM BR" tvg-name="TCM HD" tvg-logo="" tvg-chno="726" group-title="FILMES E SERIES",TCM HD
-https://xflex.top/live/94867658/46nfs2/2050.m3u8
-#EXTINF:-1 tvg-id="TCM BR" tvg-name="TCM SD" tvg-logo="" tvg-chno="727" group-title="FILMES E SERIES",TCM SD
-https://xflex.top/live/94867658/46nfs2/2051.m3u8
-#EXTINF:-1 tvg-id="TNT HD" tvg-name="TNT FHD" tvg-logo="" tvg-chno="728" group-title="FILMES E SERIES",TNT FHD
-https://xflex.top/live/94867658/46nfs2/2093.m3u8
-#EXTINF:-1 tvg-id="TNT HD" tvg-name="TNT HD" tvg-logo="" tvg-chno="729" group-title="FILMES E SERIES",TNT HD
-https://xflex.top/live/94867658/46nfs2/2095.m3u8
-#EXTINF:-1 tvg-id="TNT NOVELAS" tvg-name="TNT NOVELAS HD" tvg-logo="" tvg-chno="730" group-title="FILMES E SERIES",TNT NOVELAS HD
-https://xflex.top/live/94867658/46nfs2/2097.ts
-#EXTINF:-1 tvg-id="TNT HD" tvg-name="TNT SD" tvg-logo="" tvg-chno="731" group-title="FILMES E SERIES",TNT SD
-https://xflex.top/live/94867658/46nfs2/2098.m3u8
-#EXTINF:-1 tvg-id="TNT SERIES HD" tvg-name="TNT SERIES FHD" tvg-logo="" tvg-chno="732" group-title="FILMES E SERIES",TNT SERIES FHD
-https://xflex.top/live/94867658/46nfs2/2099.m3u8
-#EXTINF:-1 tvg-id="TNT SERIES HD" tvg-name="TNT SERIES HD" tvg-logo="" tvg-chno="733" group-title="FILMES E SERIES",TNT SERIES HD
-https://xflex.top/live/94867658/46nfs2/2101.m3u8
-#EXTINF:-1 tvg-id="TNT SERIES HD" tvg-name="TNT SERIES SD" tvg-logo="" tvg-chno="734" group-title="FILMES E SERIES",TNT SERIES SD
-https://xflex.top/live/94867658/46nfs2/2103.m3u8
-#EXTINF:-1 tvg-id="br#cultura-hd" tvg-name="TV CULTURA FHD" tvg-logo="https://img.njkgr.xyz/cultura.png" tvg-chno="735" group-title="FILMES E SERIES",TV CULTURA FHD
-https://xflex.top/live/94867658/46nfs2/1127.m3u8
-#EXTINF:-1 tvg-id="br#cultura-hd" tvg-name="TV CULTURA SD" tvg-logo="https://img.njkgr.xyz/cultura.png" tvg-chno="736" group-title="FILMES E SERIES",TV CULTURA SD
-https://xflex.top/live/94867658/46nfs2/1126.m3u8
-#EXTINF:-1 tvg-id="UNIVERSAL PREMIERE HD" tvg-name="UNIVERSAL PREMIERE FHD" tvg-logo="" tvg-chno="737" group-title="FILMES E SERIES",UNIVERSAL PREMIERE FHD
-https://xflex.top/live/94867658/46nfs2/2161.ts
-#EXTINF:-1 tvg-id="UNIVERSAL PREMIERE HD" tvg-name="UNIVERSAL PREMIERE HD" tvg-logo="" tvg-chno="738" group-title="FILMES E SERIES",UNIVERSAL PREMIERE HD
-https://xflex.top/live/94867658/46nfs2/2162.ts
-#EXTINF:-1 tvg-id="UNIVERSAL TV HD" tvg-name="UNIVERSAL TV FHD" tvg-logo="" tvg-chno="739" group-title="FILMES E SERIES",UNIVERSAL TV FHD
-https://xflex.top/live/94867658/46nfs2/2164.ts
-#EXTINF:-1 tvg-id="UNIVERSAL TV HD" tvg-name="UNIVERSAL TV HD" tvg-logo="" tvg-chno="740" group-title="FILMES E SERIES",UNIVERSAL TV HD
-https://xflex.top/live/94867658/46nfs2/2165.ts
-#EXTINF:-1 tvg-id="UNIVERSAL TV HD" tvg-name="UNIVERSAL TV SD" tvg-logo="" tvg-chno="741" group-title="FILMES E SERIES",UNIVERSAL TV SD
-https://xflex.top/live/94867658/46nfs2/2166.ts
-#EXTINF:-1 tvg-id="USA HD" tvg-name="USA FHD" tvg-logo="" tvg-chno="742" group-title="FILMES E SERIES",USA FHD
-https://xflex.top/live/94867658/46nfs2/2170.ts
-#EXTINF:-1 tvg-id="USA HD" tvg-name="USA HD" tvg-logo="" tvg-chno="743" group-title="FILMES E SERIES",USA HD
-https://xflex.top/live/94867658/46nfs2/2172.ts
-#EXTINF:-1 tvg-id="USA HD" tvg-name="USA SD" tvg-logo="" tvg-chno="744" group-title="FILMES E SERIES",USA SD
-https://xflex.top/live/94867658/46nfs2/2173.ts
-#EXTINF:-1 tvg-id="WARNER CHANNEL" tvg-name="WARNER CHANNEL FHD" tvg-logo="" tvg-chno="745" group-title="FILMES E SERIES",WARNER CHANNEL FHD
-https://xflex.top/live/94867658/46nfs2/2177.m3u8
-#EXTINF:-1 tvg-id="WARNER CHANNEL" tvg-name="WARNER CHANNEL HD" tvg-logo="" tvg-chno="746" group-title="FILMES E SERIES",WARNER CHANNEL HD
-https://xflex.top/live/94867658/46nfs2/2179.m3u8
-#EXTINF:-1 tvg-id="WARNER CHANNEL" tvg-name="WARNER CHANNEL SD" tvg-logo="" tvg-chno="747" group-title="FILMES E SERIES",WARNER CHANNEL SD
-https://xflex.top/live/94867658/46nfs2/2180.m3u8
-#EXTINF:-1 tvg-id="CARTOON HD" tvg-name="CARTOON NETWORK FHD" tvg-logo="" tvg-chno="748" group-title="INFANTIS",CARTOON NETWORK FHD
-https://xflex.top/live/94867658/46nfs2/1083.m3u8
-#EXTINF:-1 tvg-id="CARTOON HD" tvg-name="CARTOON NETWORK HD" tvg-logo="" tvg-chno="749" group-title="INFANTIS",CARTOON NETWORK HD
-https://xflex.top/live/94867658/46nfs2/1085.m3u8
-#EXTINF:-1 tvg-id="CARTOON HD" tvg-name="CARTOON NETWORK SD" tvg-logo="" tvg-chno="750" group-title="INFANTIS",CARTOON NETWORK SD
-https://xflex.top/live/94867658/46nfs2/1086.m3u8
-#EXTINF:-1 tvg-id="CARTOONITO" tvg-name="CARTOONITO FHD" tvg-logo="" tvg-chno="751" group-title="INFANTIS",CARTOONITO FHD
-https://xflex.top/live/94867658/46nfs2/1088.m3u8
-#EXTINF:-1 tvg-id="CARTOONITO" tvg-name="CARTOONITO HD" tvg-logo="" tvg-chno="752" group-title="INFANTIS",CARTOONITO HD
-https://xflex.top/live/94867658/46nfs2/1090.m3u8
-#EXTINF:-1 tvg-id="CARTOONITO" tvg-name="CARTOONITO SD" tvg-logo="" tvg-chno="753" group-title="INFANTIS",CARTOONITO SD
-https://xflex.top/live/94867658/46nfs2/1091.m3u8
-#EXTINF:-1 tvg-id="DISCOVERY KIDS HD" tvg-name="DISCOVERY KIDS FHD" tvg-logo="" tvg-chno="754" group-title="INFANTIS",DISCOVERY KIDS FHD
-https://xflex.top/live/94867658/46nfs2/1154.m3u8
-#EXTINF:-1 tvg-id="DISCOVERY KIDS HD" tvg-name="DISCOVERY KIDS HD" tvg-logo="" tvg-chno="755" group-title="INFANTIS",DISCOVERY KIDS HD
-https://xflex.top/live/94867658/46nfs2/1156.m3u8
-#EXTINF:-1 tvg-id="DISCOVERY KIDS HD" tvg-name="DISCOVERY KIDS SD" tvg-logo="" tvg-chno="756" group-title="INFANTIS",DISCOVERY KIDS SD
-https://xflex.top/live/94867658/46nfs2/1157.m3u8
 #EXTINF:-1 tvg-id="gloob-fhd" tvg-name="GLOOB FHD⭐" tvg-logo="" tvg-chno="757" group-title="INFANTIS",GLOOB FHD⭐
 https://xflex.top/live/94867658/46nfs2/1612.m3u8
-#EXTINF:-1 tvg-id="GLOOB HD" tvg-name="GLOOB FHD" tvg-logo="" tvg-chno="758" group-title="INFANTIS",GLOOB FHD
-https://xflex.top/live/94867658/46nfs2/1613.m3u8
 #EXTINF:-1 tvg-id="gloob-hd" tvg-name="GLOOB HD⭐" tvg-logo="" tvg-chno="759" group-title="INFANTIS",GLOOB HD⭐
 https://xflex.top/live/94867658/46nfs2/1614.m3u8
-#EXTINF:-1 tvg-id="GLOOB HD" tvg-name="GLOOB HD" tvg-logo="" tvg-chno="760" group-title="INFANTIS",GLOOB HD
-https://xflex.top/live/94867658/46nfs2/1615.m3u8
 #EXTINF:-1 tvg-id="gloob-sd" tvg-name="GLOOB SD⭐" tvg-logo="" tvg-chno="761" group-title="INFANTIS",GLOOB SD⭐
 https://xflex.top/live/94867658/46nfs2/1616.m3u8
-#EXTINF:-1 tvg-id="GLOOB HD" tvg-name="GLOOB SD" tvg-logo="" tvg-chno="762" group-title="INFANTIS",GLOOB SD
-https://xflex.top/live/94867658/46nfs2/1617.m3u8
 #EXTINF:-1 tvg-id="gloobinho-fhd" tvg-name="GLOOBINHO FHD⭐" tvg-logo="" tvg-chno="763" group-title="INFANTIS",GLOOBINHO FHD⭐
 https://xflex.top/live/94867658/46nfs2/1618.m3u8
-#EXTINF:-1 tvg-id="GLOOBINHO HD" tvg-name="GLOOBINHO FHD" tvg-logo="" tvg-chno="764" group-title="INFANTIS",GLOOBINHO FHD
-https://xflex.top/live/94867658/46nfs2/1619.m3u8
 #EXTINF:-1 tvg-id="gloobinho-hd" tvg-name="GLOOBINHO HD⭐" tvg-logo="" tvg-chno="765" group-title="INFANTIS",GLOOBINHO HD⭐
 https://xflex.top/live/94867658/46nfs2/1620.m3u8
-#EXTINF:-1 tvg-id="GLOOBINHO HD" tvg-name="GLOOBINHO HD" tvg-logo="" tvg-chno="766" group-title="INFANTIS",GLOOBINHO HD
-https://xflex.top/live/94867658/46nfs2/1621.m3u8
 #EXTINF:-1 tvg-id="gloobinho-sd" tvg-name="GLOOBINHO SD⭐" tvg-logo="" tvg-chno="767" group-title="INFANTIS",GLOOBINHO SD⭐
 https://xflex.top/live/94867658/46nfs2/1622.m3u8
-#EXTINF:-1 tvg-id="GLOOBINHO HD" tvg-name="GLOOBINHO SD" tvg-logo="" tvg-chno="768" group-title="INFANTIS",GLOOBINHO SD
-https://xflex.top/live/94867658/46nfs2/1623.m3u8
-#EXTINF:-1 tvg-id="tooncast-fhd" tvg-name="TOONCAST FHD" tvg-logo="" tvg-chno="769" group-title="INFANTIS",TOONCAST FHD
-https://xflex.top/live/94867658/46nfs2/2201.m3u8
-#EXTINF:-1 tvg-id="TOONCAST" tvg-name="TOONCAST HD" tvg-logo="" tvg-chno="770" group-title="INFANTIS",TOONCAST HD
-https://xflex.top/live/94867658/46nfs2/2105.m3u8
-#EXTINF:-1 tvg-id="TOONCAST" tvg-name="TOONCAST SD" tvg-logo="" tvg-chno="771" group-title="INFANTIS",TOONCAST SD
-https://xflex.top/live/94867658/46nfs2/2106.m3u8
-#EXTINF:-1 tvg-id="TV RA TIM BUM" tvg-name="TV RA TIM BUM FHD" tvg-logo="" tvg-chno="772" group-title="INFANTIS",TV RA TIM BUM FHD
-https://xflex.top/live/94867658/46nfs2/2154.ts
-#EXTINF:-1 tvg-id="TV RA TIM BUM" tvg-name="TV RA TIM BUM HD" tvg-logo="" tvg-chno="773" group-title="INFANTIS",TV RA TIM BUM HD
-https://xflex.top/live/94867658/46nfs2/2155.ts
-#EXTINF:-1 tvg-id="TV RA TIM BUM" tvg-name="TV RA TIM BUM SD" tvg-logo="" tvg-chno="774" group-title="INFANTIS",TV RA TIM BUM SD
-https://xflex.top/live/94867658/46nfs2/2156.ts
-#EXTINF:-1 tvg-id="ZOOMOO HD" tvg-name="ZOOMOO FHD" tvg-logo="" tvg-chno="775" group-title="INFANTIS",ZOOMOO FHD
-https://xflex.top/live/94867658/46nfs2/2198.ts
-#EXTINF:-1 tvg-id="ZOOMOO HD" tvg-name="ZOOMOO HD" tvg-logo="" tvg-chno="776" group-title="INFANTIS",ZOOMOO HD
-https://xflex.top/live/94867658/46nfs2/2199.ts
-#EXTINF:-1 tvg-id="ZOOMOO HD" tvg-name="ZOOMOO SD" tvg-logo="" tvg-chno="777" group-title="INFANTIS",ZOOMOO SD
-https://xflex.top/live/94867658/46nfs2/2200.m3u8
-#EXTINF:-1 tvg-id="A&E" tvg-name="A&E H265/HEVC" tvg-logo="" tvg-chno="778" group-title="CANAIS H265",A&E H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1002.m3u8
-#EXTINF:-1 tvg-id="ANIMAL PLANET HD" tvg-name="ANIMAL PLANET H265/HEVC" tvg-logo="" tvg-chno="779" group-title="CANAIS H265",ANIMAL PLANET H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1017.m3u8
-#EXTINF:-1 tvg-id="AXN" tvg-name="AXN H265/HEVC" tvg-logo="" tvg-chno="780" group-title="CANAIS H265",AXN H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1025.m3u8
-#EXTINF:-1 tvg-id="BAND NEWS" tvg-name="BAND NEWS H265/HEVC" tvg-logo="" tvg-chno="781" group-title="CANAIS H265",BAND NEWS H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1038.m3u8
-#EXTINF:-1 tvg-id="CARTOON HD" tvg-name="CARTOON NETWORK H265/HEVC" tvg-logo="" tvg-chno="782" group-title="CANAIS H265",CARTOON NETWORK H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1084.m3u8
-#EXTINF:-1 tvg-id="CARTOONITO" tvg-name="CARTOONITO H265/HEVC" tvg-logo="" tvg-chno="783" group-title="CANAIS H265",CARTOONITO H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1089.m3u8
-#EXTINF:-1 tvg-id="COMBATE HD" tvg-name="COMBATE H265/HEVC" tvg-logo="" tvg-chno="784" group-title="CANAIS H265",COMBATE H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1121.m3u8
-#EXTINF:-1 tvg-id="DISCOVERY HD" tvg-name="DISCOVERY CHANNEL H265/HEVC" tvg-logo="" tvg-chno="785" group-title="CANAIS H265",DISCOVERY CHANNEL H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1144.m3u8
-#EXTINF:-1 tvg-id="DISCOVERY HD" tvg-name="DISCOVERY H&H H265/HEVC" tvg-logo="" tvg-chno="786" group-title="CANAIS H265",DISCOVERY H&H H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1150.m3u8
-#EXTINF:-1 tvg-id="DISCOVERY HD" tvg-name="DISCOVERY KIDS H265/HEVC" tvg-logo="" tvg-chno="787" group-title="CANAIS H265",DISCOVERY KIDS H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1155.m3u8
-#EXTINF:-1 tvg-id="DISCOVERY HD" tvg-name="DISCOVERY SCIENCE H265" tvg-logo="https://img.njkgr.xyz/discoveryscience.png" tvg-chno="788" group-title="CANAIS H265",DISCOVERY SCIENCE H265
-https://xflex.top/live/94867658/46nfs2/1160.m3u8
-#EXTINF:-1 tvg-id="DISCOVERY HD" tvg-name="DISCOVERY THEATER H265/HEVC" tvg-logo="" tvg-chno="789" group-title="CANAIS H265",DISCOVERY THEATER H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1166.ts
-#EXTINF:-1 tvg-id="DISCOVERY HD" tvg-name="DISCOVERY TURBO H265/HEVC" tvg-logo="" tvg-chno="790" group-title="CANAIS H265",DISCOVERY TURBO H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1172.m3u8
-#EXTINF:-1 tvg-id="DISCOVERY HD" tvg-name="DISCOVERY WORLD H265/HEVC" tvg-logo="" tvg-chno="791" group-title="CANAIS H265",DISCOVERY WORLD H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1178.m3u8
-#EXTINF:-1 tvg-id="E!" tvg-name="E! H265/HEVC" tvg-logo="" tvg-chno="792" group-title="CANAIS H265",E! H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1188.m3u8
-#EXTINF:-1 tvg-id="ESPN 2" tvg-name="ESPN 2 H265/HEVC" tvg-logo="" tvg-chno="793" group-title="CANAIS H265",ESPN 2 H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1192.m3u8
-#EXTINF:-1 tvg-id="ESPN 6" tvg-name="ESPN 6 H265/HEVC" tvg-logo="" tvg-chno="794" group-title="CANAIS H265",ESPN 6 H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1207.m3u8
-#EXTINF:-1 tvg-id="ESPN" tvg-name="ESPN H265/HEVC" tvg-logo="" tvg-chno="795" group-title="CANAIS H265",ESPN H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1211.m3u8
-#EXTINF:-1 tvg-id="FISH TV" tvg-name="FISH TV H265/HEVC" tvg-logo="" tvg-chno="796" group-title="CANAIS H265",FISH TV H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1221.m3u8
-#EXTINF:-1 tvg-id="FOOD NETWORK HD" tvg-name="FOOD NETWORK H265/HEVC" tvg-logo="" tvg-chno="797" group-title="CANAIS H265",FOOD NETWORK H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1223.m3u8
-#EXTINF:-1 tvg-id="GLOBO MINAS" tvg-name="GLOBO MINAS H265/HEVC" tvg-logo="" tvg-chno="798" group-title="CANAIS H265",GLOBO MINAS H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1274.m3u8
-#EXTINF:-1 tvg-id="GLOBONEWS" tvg-name="GLOBO NEWS H265/HEVC" tvg-logo="" tvg-chno="799" group-title="CANAIS H265",GLOBO NEWS H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1277.m3u8
-#EXTINF:-1 tvg-id="GLOBO SAO PAULO" tvg-name="GLOBO SP H265/HEVC" tvg-logo="" tvg-chno="800" group-title="CANAIS H265",GLOBO SP H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1398.m3u8
-#EXTINF:-1 tvg-id="GLOBO GOIÂNIA" tvg-name="GLOBO TV ANHAGUERA H265/HEVC" tvg-logo="" tvg-chno="801" group-title="CANAIS H265",GLOBO TV ANHAGUERA H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1403.m3u8
-#EXTINF:-1 tvg-id="HISTORY 2" tvg-name="H2 FHD H265" tvg-logo="" tvg-chno="802" group-title="CANAIS H265",H2 FHD H265
-https://xflex.top/live/94867658/46nfs2/1635.m3u8
-#EXTINF:-1 tvg-id="HBO" tvg-name="HBO 2 H265/HEVC" tvg-logo="" tvg-chno="803" group-title="CANAIS H265",HBO 2 H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1639.m3u8
-#EXTINF:-1 tvg-id="HBO" tvg-name="HBO FAMILY H265/HEVC" tvg-logo="" tvg-chno="804" group-title="CANAIS H265",HBO FAMILY H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1643.m3u8
-#EXTINF:-1 tvg-id="HBO" tvg-name="HBO H265/HEVC" tvg-logo="" tvg-chno="805" group-title="CANAIS H265",HBO H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1647.m3u8
-#EXTINF:-1 tvg-id="HBO" tvg-name="HBO MUNDI H265/HEVC" tvg-logo="" tvg-chno="806" group-title="CANAIS H265",HBO MUNDI H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1650.m3u8
-#EXTINF:-1 tvg-id="HBO" tvg-name="HBO POP H265/HEVC" tvg-logo="" tvg-chno="807" group-title="CANAIS H265",HBO POP H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1654.m3u8
-#EXTINF:-1 tvg-id="HBO" tvg-name="HBO SIGNATURE H265/HEVC" tvg-logo="" tvg-chno="808" group-title="CANAIS H265",HBO SIGNATURE H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1659.m3u8
-#EXTINF:-1 tvg-id="HBO" tvg-name="HBO XTREME H265/HEVC" tvg-logo="" tvg-chno="809" group-title="CANAIS H265",HBO XTREME H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1664.m3u8
-#EXTINF:-1 tvg-id="HBO" tvg-name="HBO+ H265/HEVC" tvg-logo="" tvg-chno="810" group-title="CANAIS H265",HBO+ H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1669.m3u8
-#EXTINF:-1 tvg-id="HISTORY" tvg-name="HISTORY H265/HEVC" tvg-logo="" tvg-chno="811" group-title="CANAIS H265",HISTORY H265/HEVC
-https://xflex.top/live/94867658/46nfs2/2084.m3u8
-#EXTINF:-1 tvg-id="ID HD" tvg-name="INVESTIGAÇÃO DISCOVERY H265/HEVC" tvg-logo="" tvg-chno="812" group-title="CANAIS H265",INVESTIGAÇÃO DISCOVERY H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1677.m3u8
-#EXTINF:-1 tvg-id="LIFETIME" tvg-name="LIFETIME CHANNEL H265/HEVC" tvg-logo="" tvg-chno="813" group-title="CANAIS H265",LIFETIME CHANNEL H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1683.m3u8
-#EXTINF:-1 tvg-id="MEGAPIX HD" tvg-name="MEGAPIX H265/HEVC" tvg-logo="" tvg-chno="814" group-title="CANAIS H265",MEGAPIX H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1713.m3u8
-#EXTINF:-1 tvg-id="MULTISHOW HD" tvg-name="MULTISHOW H265/HEVC" tvg-logo="" tvg-chno="815" group-title="CANAIS H265",MULTISHOW H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1734.m3u8
-#EXTINF:-1 tvg-id="OFF HD" tvg-name="OFF H265/HEVC" tvg-logo="" tvg-chno="816" group-title="CANAIS H265",OFF H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1752.m3u8
-#EXTINF:-1 tvg-id="PREMIERE 2 HD" tvg-name="PREMIERE 2 H265/HEVC" tvg-logo="" tvg-chno="817" group-title="CANAIS H265",PREMIERE 2 H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1772.m3u8
-#EXTINF:-1 tvg-id="PREMIERE 3 HD" tvg-name="PREMIERE 3 H265/HEVC" tvg-logo="" tvg-chno="818" group-title="CANAIS H265",PREMIERE 3 H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1777.m3u8
-#EXTINF:-1 tvg-id="PREMIERE 4 HD" tvg-name="PREMIERE 4 H265/HEVC" tvg-logo="" tvg-chno="819" group-title="CANAIS H265",PREMIERE 4 H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1782.m3u8
-#EXTINF:-1 tvg-id="PREMIERE 5 HD" tvg-name="PREMIERE 5 H265/HEVC" tvg-logo="" tvg-chno="820" group-title="CANAIS H265",PREMIERE 5 H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1787.m3u8
-#EXTINF:-1 tvg-id="PREMIERE 6 HD" tvg-name="PREMIERE 6 H265/HEVC" tvg-logo="" tvg-chno="821" group-title="CANAIS H265",PREMIERE 6 H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1792.m3u8
-#EXTINF:-1 tvg-id="PREMIERE 7 HD" tvg-name="PREMIERE 7 H265/HEVC" tvg-logo="" tvg-chno="822" group-title="CANAIS H265",PREMIERE 7 H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1797.m3u8
-#EXTINF:-1 tvg-id="PREMIERE CLUBES HD" tvg-name="PREMIERE CLUBES H265/HEVC" tvg-logo="" tvg-chno="823" group-title="CANAIS H265",PREMIERE CLUBES H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1805.m3u8
-#EXTINF:-1 tvg-id="RECORD HD" tvg-name="RECORD CAMPINAS FHD H265" tvg-logo="" tvg-chno="824" group-title="CANAIS H265",RECORD CAMPINAS FHD H265
-https://xflex.top/live/94867658/46nfs2/1919.m3u8
-#EXTINF:-1 tvg-id="RECORD HD" tvg-name="RECORD H265/HEVC" tvg-logo="" tvg-chno="825" group-title="CANAIS H265",RECORD H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1920.m3u8
-#EXTINF:-1 tvg-id="RECORD HD" tvg-name="RECORD TV GOIANIA FHD H265/HEVC" tvg-logo="" tvg-chno="826" group-title="CANAIS H265",RECORD TV GOIANIA FHD H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1934.m3u8
-#EXTINF:-1 tvg-id="RECORD HD" tvg-name="RECORD TV SP H265/HEVC" tvg-logo="" tvg-chno="827" group-title="CANAIS H265",RECORD TV SP H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1936.m3u8
-#EXTINF:-1 tvg-id="REDE TV! HD" tvg-name="REDE TV H265/HEVC" tvg-logo="" tvg-chno="828" group-title="CANAIS H265",REDE TV H265/HEVC
-https://xflex.top/live/94867658/46nfs2/1951.ts
-#EXTINF:-1 tvg-id="SBT" tvg-name="SERRA DOURADA FHD H265" tvg-logo="" tvg-chno="829" group-title="CANAIS H265",SERRA DOURADA FHD H265
-https://xflex.top/live/94867658/46nfs2/2002.m3u8
-#EXTINF:-1 tvg-id="SONY CHANNEL" tvg-name="SONY H265/HEVC" tvg-logo="" tvg-chno="830" group-title="CANAIS H265",SONY H265/HEVC
-https://xflex.top/live/94867658/46nfs2/2004.m3u8
-#EXTINF:-1 tvg-id="SPACE HD" tvg-name="SPACE H265/HEVC" tvg-logo="" tvg-chno="831" group-title="CANAIS H265",SPACE H265/HEVC
-https://xflex.top/live/94867658/46nfs2/2008.m3u8
-#EXTINF:-1 tvg-id="SPORTV 2" tvg-name="SPORTV 2 H265/HEVC" tvg-logo="" tvg-chno="832" group-title="CANAIS H265",SPORTV 2 H265/HEVC
-https://xflex.top/live/94867658/46nfs2/2014.m3u8
-#EXTINF:-1 tvg-id="SPORTV 3" tvg-name="SPORTV 3 H265/HEVC" tvg-logo="" tvg-chno="833" group-title="CANAIS H265",SPORTV 3 H265/HEVC
-https://xflex.top/live/94867658/46nfs2/2021.m3u8
-#EXTINF:-1 tvg-id="SPORTV" tvg-name="SPORTV H265/HEVC" tvg-logo="" tvg-chno="834" group-title="CANAIS H265",SPORTV H265/HEVC
-https://xflex.top/live/94867658/46nfs2/2036.m3u8
-#EXTINF:-1 tvg-id="UNIVERSAL TV HD" tvg-name="STUDIO UNIVERSAL H265/HEVC" tvg-logo="" tvg-chno="835" group-title="CANAIS H265",STUDIO UNIVERSAL H265/HEVC
-https://xflex.top/live/94867658/46nfs2/2046.m3u8
-#EXTINF:-1 tvg-id="TELECINE ACTION" tvg-name="TELECINE ACTION H265/HEVC" tvg-logo="" tvg-chno="836" group-title="CANAIS H265",TELECINE ACTION H265/HEVC
-https://xflex.top/live/94867658/46nfs2/2053.m3u8
-#EXTINF:-1 tvg-id="TELECINE CULT" tvg-name="TELECINE CULT H265/HEVC" tvg-logo="" tvg-chno="837" group-title="CANAIS H265",TELECINE CULT H265/HEVC
-https://xflex.top/live/94867658/46nfs2/2058.m3u8
-#EXTINF:-1 tvg-id="TELECINE FUN" tvg-name="TELECINE FUN H265/HEVC" tvg-logo="" tvg-chno="838" group-title="CANAIS H265",TELECINE FUN H265/HEVC
-https://xflex.top/live/94867658/46nfs2/2062.m3u8
-#EXTINF:-1 tvg-id="TELECINE PIPOCA" tvg-name="TELECINE PIPOCA H265/HEVC" tvg-logo="" tvg-chno="839" group-title="CANAIS H265",TELECINE PIPOCA H265/HEVC
-https://xflex.top/live/94867658/46nfs2/2066.m3u8
-#EXTINF:-1 tvg-id="TELECINE PREMIUM" tvg-name="TELECINE PREMIUM H265/HEVC" tvg-logo="" tvg-chno="840" group-title="CANAIS H265",TELECINE PREMIUM H265/HEVC
-https://xflex.top/live/94867658/46nfs2/2071.m3u8
-#EXTINF:-1 tvg-id="TELECINE TOUCH" tvg-name="TELECINE TOUCH H265/HEVC" tvg-logo="" tvg-chno="841" group-title="CANAIS H265",TELECINE TOUCH H265/HEVC
-https://xflex.top/live/94867658/46nfs2/2076.m3u8
-#EXTINF:-1 tvg-id="TLC HD" tvg-name="TLC H265/HEVC" tvg-logo="" tvg-chno="842" group-title="CANAIS H265",TLC H265/HEVC
-https://xflex.top/live/94867658/46nfs2/2090.m3u8
-#EXTINF:-1 tvg-id="TNT HD" tvg-name="TNT H265/HEVC" tvg-logo="" tvg-chno="843" group-title="CANAIS H265",TNT H265/HEVC
-https://xflex.top/live/94867658/46nfs2/2094.m3u8
-#EXTINF:-1 tvg-id="TNT SERIES HD" tvg-name="TNT SÉRIES H265/HEVC" tvg-logo="" tvg-chno="844" group-title="CANAIS H265",TNT SÉRIES H265/HEVC
-https://xflex.top/live/94867658/46nfs2/2100.m3u8
-#EXTINF:-1 tvg-id="UNIVERSAL TV HD" tvg-name="UNIVERSAL CHANNEL H265/HEVC" tvg-logo="" tvg-chno="845" group-title="CANAIS H265",UNIVERSAL CHANNEL H265/HEVC
-https://xflex.top/live/94867658/46nfs2/2160.m3u8
-#EXTINF:-1 tvg-id="USA HD" tvg-name="USA H265/HEVC" tvg-logo="" tvg-chno="846" group-title="CANAIS H265",USA H265/HEVC
-https://xflex.top/live/94867658/46nfs2/2171.ts
-#EXTINF:-1 tvg-id="WARNER CHANNEL" tvg-name="WARNER CHANNEL H265/HEVC" tvg-logo="" tvg-chno="847" group-title="CANAIS H265",WARNER CHANNEL H265/HEVC
-https://xflex.top/live/94867658/46nfs2/2178.m3u8
-#EXTINF:-1 tvg-id="WOOHOO HD" tvg-name="WOOHOO H265/HEVC" tvg-logo="" tvg-chno="848" group-title="CANAIS H265",WOOHOO H265/HEVC
-https://xflex.top/live/94867658/46nfs2/2182.m3u8
-#EXTINF:-1 tvg-id="ANIMAL PLANET HD" tvg-name="ANIMAL PLANET UHD 4K" tvg-logo="" tvg-chno="849" group-title="UHD 4K",ANIMAL PLANET UHD 4K
-https://xflex.top/live/94867658/46nfs2/1020.m3u8
-#EXTINF:-1 tvg-id="AXN" tvg-name="AXN UHD 4K" tvg-logo="" tvg-chno="850" group-title="UHD 4K",AXN UHD 4K
-https://xflex.top/live/94867658/46nfs2/1028.m3u8
-#EXTINF:-1 tvg-id="BAND HD" tvg-name="BAND UHD 4K" tvg-logo="" tvg-chno="851" group-title="UHD 4K",BAND UHD 4K
-https://xflex.top/live/94867658/46nfs2/1053.ts
-#EXTINF:-1 tvg-id="CARTOON HD" tvg-name="CARTOON NETWORK UHD 4K" tvg-logo="" tvg-chno="852" group-title="UHD 4K",CARTOON NETWORK UHD 4K
-https://xflex.top/live/94867658/46nfs2/1087.m3u8
-#EXTINF:-1 tvg-id="COMBATE HD" tvg-name="COMBATE UHD 4K" tvg-logo="" tvg-chno="853" group-title="UHD 4K",COMBATE UHD 4K
-https://xflex.top/live/94867658/46nfs2/1125.m3u8
-#EXTINF:-1 tvg-id="DISCOVERY HD" tvg-name="DISCOVERY CHANNEL UHD 4K" tvg-logo="" tvg-chno="854" group-title="UHD 4K",DISCOVERY CHANNEL UHD 4K
-https://xflex.top/live/94867658/46nfs2/1147.ts
-#EXTINF:-1 tvg-id="DISCOVERY HD" tvg-name="DISCOVERY H&H UHD 4K" tvg-logo="" tvg-chno="855" group-title="UHD 4K",DISCOVERY H&H UHD 4K
-https://xflex.top/live/94867658/46nfs2/1153.m3u8
-#EXTINF:-1 tvg-id="DISCOVERY HD" tvg-name="DISCOVERY TURBO UHD 4K" tvg-logo="" tvg-chno="856" group-title="UHD 4K",DISCOVERY TURBO UHD 4K
-https://xflex.top/live/94867658/46nfs2/1175.m3u8
-#EXTINF:-1 tvg-id="ESPN 4" tvg-name="ESPN 4 UHD 4K" tvg-logo="" tvg-chno="857" group-title="UHD 4K",ESPN 4 UHD 4K
-https://xflex.top/live/94867658/46nfs2/1201.m3u8
-#EXTINF:-1 tvg-id="ESPN 5" tvg-name="ESPN 5 UHD 4K" tvg-logo="" tvg-chno="858" group-title="UHD 4K",ESPN 5 UHD 4K
-https://xflex.top/live/94867658/46nfs2/1205.m3u8
-#EXTINF:-1 tvg-id="ESPN" tvg-name="ESPN UHD 4K" tvg-logo="" tvg-chno="859" group-title="UHD 4K",ESPN UHD 4K
-https://xflex.top/live/94867658/46nfs2/1214.m3u8
-#EXTINF:-1 tvg-id="GAZETA" tvg-name="GAZETA UHD 4K" tvg-logo="" tvg-chno="860" group-title="UHD 4K",GAZETA UHD 4K
-https://xflex.top/live/94867658/46nfs2/1236.m3u8
-#EXTINF:-1 tvg-id="GLOBONEWS" tvg-name="GLOBO NEWS UDH 4K" tvg-logo="" tvg-chno="861" group-title="UHD 4K",GLOBO NEWS UDH 4K
-https://xflex.top/live/94867658/46nfs2/1282.m3u8
-#EXTINF:-1 tvg-id="VIVA HD" tvg-name="GLOBOPLAY NOVELAS UHD 4K" tvg-logo="" tvg-chno="862" group-title="UHD 4K",GLOBOPLAY NOVELAS UHD 4K
-https://xflex.top/live/94867658/46nfs2/1611.m3u8
-#EXTINF:-1 tvg-id="GNT HD" tvg-name="GNT UHD 4K" tvg-logo="" tvg-chno="863" group-title="UHD 4K",GNT UHD 4K
-https://xflex.top/live/94867658/46nfs2/1630.m3u8
-#EXTINF:-1 tvg-id="HBO" tvg-name="HBO UHD 4K" tvg-logo="" tvg-chno="864" group-title="UHD 4K",HBO UHD 4K
-https://xflex.top/live/94867658/46nfs2/1662.m3u8
-#EXTINF:-1 tvg-id="HBO" tvg-name="HBO XTREME UHD 4K" tvg-logo="" tvg-chno="865" group-title="UHD 4K",HBO XTREME UHD 4K
-https://xflex.top/live/94867658/46nfs2/1667.m3u8
-#EXTINF:-1 tvg-id="MEGAPIX HD" tvg-name="MEGAPIX UHD 4K" tvg-logo="" tvg-chno="866" group-title="UHD 4K",MEGAPIX UHD 4K
-https://xflex.top/live/94867658/46nfs2/1716.m3u8
-#EXTINF:-1 tvg-id="MULTISHOW HD" tvg-name="MULTISHOW UHD 4K" tvg-logo="" tvg-chno="867" group-title="UHD 4K",MULTISHOW UHD 4K
-https://xflex.top/live/94867658/46nfs2/1739.m3u8
-#EXTINF:-1 tvg-id="PREMIERE CLUBES HD" tvg-name="PREMIERE CLUBES UHD 4K" tvg-logo="" tvg-chno="868" group-title="UHD 4K",PREMIERE CLUBES UHD 4K
-https://xflex.top/live/94867658/46nfs2/1809.m3u8
-#EXTINF:-1 tvg-id="RECORD HD" tvg-name="RECORD UHD 4K" tvg-logo="" tvg-chno="869" group-title="UHD 4K",RECORD UHD 4K
-https://xflex.top/live/94867658/46nfs2/1939.m3u8
-#EXTINF:-1 tvg-id="REDE TV! HD" tvg-name="REDE TV UHD 4K" tvg-logo="" tvg-chno="870" group-title="UHD 4K",REDE TV UHD 4K
-https://xflex.top/live/94867658/46nfs2/1954.ts
-#EXTINF:-1 tvg-id="SBT" tvg-name="SBT UHD 4K" tvg-logo="" tvg-chno="871" group-title="UHD 4K",SBT UHD 4K
-https://xflex.top/live/94867658/46nfs2/1999.m3u8
-#EXTINF:-1 tvg-id="SPACE HD" tvg-name="SPACE UHD 4K" tvg-logo="" tvg-chno="872" group-title="UHD 4K",SPACE UHD 4K
-https://xflex.top/live/94867658/46nfs2/2011.m3u8
-#EXTINF:-1 tvg-id="SPORTV" tvg-name="SPORTV UHD 4K" tvg-logo="" tvg-chno="873" group-title="UHD 4K",SPORTV UHD 4K
-https://xflex.top/live/94867658/46nfs2/2041.m3u8
-#EXTINF:-1 tvg-id="TELECINE ACTION" tvg-name="TELECINE ACTION UHD 4K" tvg-logo="" tvg-chno="874" group-title="UHD 4K",TELECINE ACTION UHD 4K
-https://xflex.top/live/94867658/46nfs2/2056.m3u8
-#EXTINF:-1 tvg-id="TELECINE PIPOCA" tvg-name="TELECINE PIPOCA UHD 4K" tvg-logo="" tvg-chno="875" group-title="UHD 4K",TELECINE PIPOCA UHD 4K
-https://xflex.top/live/94867658/46nfs2/2069.m3u8
-#EXTINF:-1 tvg-id="TELECINE PREMIUM" tvg-name="TELECINE PREMIUM UHD 4K" tvg-logo="" tvg-chno="876" group-title="UHD 4K",TELECINE PREMIUM UHD 4K
-https://xflex.top/live/94867658/46nfs2/2074.m3u8
-#EXTINF:-1 tvg-id="TNT HD" tvg-name="TNT UHD 4K" tvg-logo="" tvg-chno="877" group-title="UHD 4K",TNT UHD 4K
-https://xflex.top/live/94867658/46nfs2/2104.m3u8
-#EXTINF:-1 tvg-id="UNIVERSAL TV HD" tvg-name="UNIVERSAL TV UHD 4K" tvg-logo="" tvg-chno="878" group-title="UHD 4K",UNIVERSAL TV UHD 4K
-https://xflex.top/live/94867658/46nfs2/2167.m3u8
-#EXTINF:-1 tvg-id="BIS HD" tvg-name="BIS FHD" tvg-logo="" tvg-chno="879" group-title="MUSICAS",BIS FHD
-https://xflex.top/live/94867658/46nfs2/1055.m3u8
 #EXTINF:-1 tvg-id="bis-hd" tvg-name="BIS HD⭐" tvg-logo="" tvg-chno="880" group-title="MUSICAS",BIS HD⭐
 https://xflex.top/live/94867658/46nfs2/1057.m3u8
 #EXTINF:-1 tvg-id="multishow-fhd" tvg-name="MULTISHOW FHD⭐" tvg-logo="" tvg-chno="881" group-title="MUSICAS",MULTISHOW FHD⭐
 https://xflex.top/live/94867658/46nfs2/1732.m3u8
-#EXTINF:-1 tvg-id="MULTISHOW HD" tvg-name="MULTISHOW FHD" tvg-logo="" tvg-chno="882" group-title="MUSICAS",MULTISHOW FHD
-https://xflex.top/live/94867658/46nfs2/1733.m3u8
 #EXTINF:-1 tvg-id="multishow-hd" tvg-name="MULTISHOW HD⭐" tvg-logo="" tvg-chno="883" group-title="MUSICAS",MULTISHOW HD⭐
 https://xflex.top/live/94867658/46nfs2/1735.m3u8
-#EXTINF:-1 tvg-id="MULTISHOW HD" tvg-name="MULTISHOW HD" tvg-logo="" tvg-chno="884" group-title="MUSICAS",MULTISHOW HD
-https://xflex.top/live/94867658/46nfs2/1736.m3u8
 #EXTINF:-1 tvg-id="multishow-sd" tvg-name="MULTISHOW SD⭐" tvg-logo="" tvg-chno="885" group-title="MUSICAS",MULTISHOW SD⭐
 https://xflex.top/live/94867658/46nfs2/1737.m3u8
-#EXTINF:-1 tvg-id="MULTISHOW HD" tvg-name="MULTISHOW SD" tvg-logo="" tvg-chno="886" group-title="MUSICAS",MULTISHOW SD
-https://xflex.top/live/94867658/46nfs2/1738.m3u8
-#EXTINF:-1 tvg-id="MUSIC BOX BRAZIL" tvg-name="MUSIC BOX BRAZIL FHD" tvg-logo="" tvg-chno="887" group-title="MUSICAS",MUSIC BOX BRAZIL FHD
-https://xflex.top/live/94867658/46nfs2/1740.ts
-#EXTINF:-1 tvg-id="MUSIC BOX BRAZIL" tvg-name="MUSIC BOX BRAZIL HD" tvg-logo="" tvg-chno="888" group-title="MUSICAS",MUSIC BOX BRAZIL HD
-https://xflex.top/live/94867658/46nfs2/1741.ts
-#EXTINF:-1 tvg-id="MUSIC BOX BRAZIL" tvg-name="MUSIC BOX BRAZIL SD" tvg-logo="" tvg-chno="889" group-title="MUSICAS",MUSIC BOX BRAZIL SD
-https://xflex.top/live/94867658/46nfs2/1742.ts
-#EXTINF:-1 tvg-id="PRIME BOX BRAZIL" tvg-name="PRIME BOX BRASIL FHD" tvg-logo="" tvg-chno="890" group-title="MUSICAS",PRIME BOX BRASIL FHD
-https://xflex.top/live/94867658/46nfs2/1810.ts
-#EXTINF:-1 tvg-id="PRIME BOX BRAZIL" tvg-name="PRIME BOX BRASIL HD" tvg-logo="" tvg-chno="891" group-title="MUSICAS",PRIME BOX BRASIL HD
-https://xflex.top/live/94867658/46nfs2/1811.ts
-#EXTINF:-1 tvg-id="PRIME BOX BRAZIL" tvg-name="PRIME BOX BRASIL SD" tvg-logo="" tvg-chno="892" group-title="MUSICAS",PRIME BOX BRASIL SD
-https://xflex.top/live/94867658/46nfs2/1812.m3u8
-#EXTINF:-1 tvg-id="TRAVEL BOX" tvg-name="TRAVEL BOX BRAZIL FHD" tvg-logo="" tvg-chno="893" group-title="MUSICAS",TRAVEL BOX BRAZIL FHD
-https://xflex.top/live/94867658/46nfs2/2111.ts
-#EXTINF:-1 tvg-id="TRAVEL BOX" tvg-name="TRAVEL BOX BRAZIL HD" tvg-logo="" tvg-chno="894" group-title="MUSICAS",TRAVEL BOX BRAZIL HD
-https://xflex.top/live/94867658/46nfs2/2112.ts
-#EXTINF:-1 tvg-id="TRAVEL BOX" tvg-name="TRAVEL BOX BRAZIL SD" tvg-logo="" tvg-chno="895" group-title="MUSICAS",TRAVEL BOX BRAZIL SD
-https://xflex.top/live/94867658/46nfs2/2113.ts
-#EXTINF:-1 tvg-id="CANÇÃO NOVA HD" tvg-name="CANÇÃO NOVA HD" tvg-logo="https://img.njkgr.xyz/cancaonova.png" tvg-chno="896" group-title="RELIGIOSOS",CANÇÃO NOVA HD
-https://xflex.top/live/94867658/46nfs2/1081.m3u8
-#EXTINF:-1 tvg-id="CANÇÃO NOVA HD" tvg-name="CANÇÃO NOVA SD" tvg-logo="" tvg-chno="897" group-title="RELIGIOSOS",CANÇÃO NOVA SD
-https://xflex.top/live/94867658/46nfs2/1082.m3u8
-#EXTINF:-1 tvg-id="TV Pai Eterno HD" tvg-name="PAI ETERNO FHD" tvg-logo="" tvg-chno="898" group-title="RELIGIOSOS",PAI ETERNO FHD
-https://xflex.top/live/94867658/46nfs2/1756.ts
-#EXTINF:-1 tvg-id="TV Pai Eterno HD" tvg-name="PAI ETERNO HD" tvg-logo="" tvg-chno="899" group-title="RELIGIOSOS",PAI ETERNO HD
-https://xflex.top/live/94867658/46nfs2/1757.ts
-#EXTINF:-1 tvg-id="TV Pai Eterno HD" tvg-name="PAI ETERNO SD" tvg-logo="" tvg-chno="900" group-title="RELIGIOSOS",PAI ETERNO SD
-https://xflex.top/live/94867658/46nfs2/1758.m3u8
-#EXTINF:-1 tvg-id="REDE GOSPEL" tvg-name="REDE GOSPEL FHD" tvg-logo="https://img.njkgr.xyz/redegospel.png" tvg-chno="901" group-title="RELIGIOSOS",REDE GOSPEL FHD
-https://xflex.top/live/94867658/46nfs2/1942.m3u8
-#EXTINF:-1 tvg-id="br#rede-gospel-hd" tvg-name="REDE GOSPEL HD" tvg-logo="https://img.njkgr.xyz/redegospel.png" tvg-chno="902" group-title="RELIGIOSOS",REDE GOSPEL HD
-https://xflex.top/live/94867658/46nfs2/1944.m3u8
-#EXTINF:-1 tvg-id="RedeSuperdeTelevisao.br" tvg-name="REDE SUPER SD" tvg-logo="" tvg-chno="903" group-title="RELIGIOSOS",REDE SUPER SD
-https://xflex.top/live/94867658/46nfs2/1948.ts
-#EXTINF:-1 tvg-id="TV Pampa" tvg-name="REDE TV PAMPA HD" tvg-logo="" tvg-chno="904" group-title="RELIGIOSOS",REDE TV PAMPA HD
-https://xflex.top/live/94867658/46nfs2/2153.m3u8
-#EXTINF:-1 tvg-id="REDE VIDA" tvg-name="REDE VIDA FHD" tvg-logo="https://img.njkgr.xyz/redevida.png" tvg-chno="905" group-title="RELIGIOSOS",REDE VIDA FHD
-https://xflex.top/live/94867658/46nfs2/1956.m3u8
-#EXTINF:-1 tvg-id="REDE VIDA" tvg-name="REDE VIDA HD" tvg-logo="https://img.njkgr.xyz/redevida.png" tvg-chno="906" group-title="RELIGIOSOS",REDE VIDA HD
-https://xflex.top/live/94867658/46nfs2/1958.m3u8
-#EXTINF:-1 tvg-id="REDE VIDA" tvg-name="REDE VIDA SD" tvg-logo="" tvg-chno="907" group-title="RELIGIOSOS",REDE VIDA SD
-https://xflex.top/live/94867658/46nfs2/1959.m3u8
-#EXTINF:-1 tvg-id="Rit.br" tvg-name="RIT TV SD" tvg-logo="https://img.njkgr.xyz/rit.png" tvg-chno="908" group-title="RELIGIOSOS",RIT TV SD
-https://xflex.top/live/94867658/46nfs2/1960.m3u8
-#EXTINF:-1 tvg-id="TV APARECIDA HD" tvg-name="TV APARECIDA FHD" tvg-logo="https://img.njkgr.xyz/aparecida.png" tvg-chno="909" group-title="RELIGIOSOS",TV APARECIDA FHD
-https://xflex.top/live/94867658/46nfs2/2117.m3u8
-#EXTINF:-1 tvg-id="TV APARECIDA HD" tvg-name="TV APARECIDA HD" tvg-logo="https://img.njkgr.xyz/aparecida.png" tvg-chno="910" group-title="RELIGIOSOS",TV APARECIDA HD
-https://xflex.top/live/94867658/46nfs2/2119.m3u8
-#EXTINF:-1 tvg-id="TV APARECIDA HD" tvg-name="TV APARECIDA SD" tvg-logo="" tvg-chno="911" group-title="RELIGIOSOS",TV APARECIDA SD
-https://xflex.top/live/94867658/46nfs2/2120.m3u8
-#EXTINF:-1 tvg-id="tv-boa-vontade-fhd" tvg-name="TV BOA VONTADE FHD" tvg-logo="" tvg-chno="912" group-title="RELIGIOSOS",TV BOA VONTADE FHD
-https://xflex.top/live/94867658/46nfs2/2202.m3u8
-#EXTINF:-1 tvg-id="Boavontadetv.br" tvg-name="TV BOA VONTADE HD" tvg-logo="" tvg-chno="913" group-title="RELIGIOSOS",TV BOA VONTADE HD
-https://xflex.top/live/94867658/46nfs2/2121.m3u8
-#EXTINF:-1 tvg-id="Boavontadetv.br" tvg-name="TV BOA VONTADE SD" tvg-logo="" tvg-chno="914" group-title="RELIGIOSOS",TV BOA VONTADE SD
-https://xflex.top/live/94867658/46nfs2/2122.m3u8
-#EXTINF:-1 tvg-id="tv-evangelizar-hd" tvg-name="TV EVANGELIZAR HD" tvg-logo="http://dns.fontedecanais.com.br:80/tigertvnew/39584911/1795" tvg-chno="915" group-title="RELIGIOSOS",TV EVANGELIZAR HD
-https://xflex.top/live/94867658/46nfs2/2135.ts
-#EXTINF:-1 tvg-id="tv-gide-es-fhd" tvg-name="TV GIDEÕES FHD" tvg-logo="" tvg-chno="916" group-title="RELIGIOSOS",TV GIDEÕES FHD
-https://xflex.top/live/94867658/46nfs2/2140.ts
-#EXTINF:-1 tvg-id="Tvnovotempo.br" tvg-name="TV NOVO TEMPO FHD" tvg-logo="https://img.njkgr.xyz/novotempo.png" tvg-chno="917" group-title="RELIGIOSOS",TV NOVO TEMPO FHD
-https://xflex.top/live/94867658/46nfs2/2145.m3u8
-#EXTINF:-1 tvg-id="Tvnovotempo.br" tvg-name="TV NOVO TEMPO HD" tvg-logo="https://img.njkgr.xyz/novotempo.png" tvg-chno="918" group-title="RELIGIOSOS",TV NOVO TEMPO HD
-https://xflex.top/live/94867658/46nfs2/2146.m3u8
-#EXTINF:-1 tvg-id="Tvnovotempo.br" tvg-name="TV NOVO TEMPO SD" tvg-logo="" tvg-chno="919" group-title="RELIGIOSOS",TV NOVO TEMPO SD
-https://xflex.top/live/94867658/46nfs2/2147.m3u8
-#EXTINF:-1 tvg-id="tv-padre-cicero-hd" tvg-name="TV PADRE CICERO HD" tvg-logo="" tvg-chno="920" group-title="RELIGIOSOS",TV PADRE CICERO HD
-https://xflex.top/live/94867658/46nfs2/2149.m3u8
-#EXTINF:-1 tvg-id="SBT" tvg-name="SBT BRASILIA HD" tvg-logo="" tvg-chno="921" group-title="SBT",SBT BRASILIA HD
-https://xflex.top/live/94867658/46nfs2/1964.m3u8
-#EXTINF:-1 tvg-id="SBT" tvg-name="SBT CENTRAL FHD" tvg-logo="" tvg-chno="922" group-title="SBT",SBT CENTRAL FHD
-https://xflex.top/live/94867658/46nfs2/1966.m3u8
-#EXTINF:-1 tvg-id="SBT" tvg-name="SBT CENTRAL HD" tvg-logo="" tvg-chno="923" group-title="SBT",SBT CENTRAL HD
-https://xflex.top/live/94867658/46nfs2/1967.m3u8
-#EXTINF:-1 tvg-id="SBT" tvg-name="SBT PARA FHD" tvg-logo="" tvg-chno="924" group-title="SBT",SBT PARA FHD
-https://xflex.top/live/94867658/46nfs2/1971.ts
-#EXTINF:-1 tvg-id="SBT" tvg-name="SBT PARA HD" tvg-logo="" tvg-chno="925" group-title="SBT",SBT PARA HD
-https://xflex.top/live/94867658/46nfs2/1972.ts
-#EXTINF:-1 tvg-id="SBT" tvg-name="SBT REDE MASSA HD" tvg-logo="" tvg-chno="926" group-title="SBT",SBT REDE MASSA HD
-https://xflex.top/live/94867658/46nfs2/1975.m3u8
-#EXTINF:-1 tvg-id="SBT" tvg-name="SBT RIBEIRAO PRETO FHD" tvg-logo="" tvg-chno="927" group-title="SBT",SBT RIBEIRAO PRETO FHD
-https://xflex.top/live/94867658/46nfs2/1976.m3u8
-#EXTINF:-1 tvg-id="SBT" tvg-name="SBT RIBEIRAO PRETO HD" tvg-logo="" tvg-chno="928" group-title="SBT",SBT RIBEIRAO PRETO HD
-https://xflex.top/live/94867658/46nfs2/1977.m3u8
-#EXTINF:-1 tvg-id="SBT" tvg-name="SBT RJ FHD" tvg-logo="" tvg-chno="929" group-title="SBT",SBT RJ FHD
-https://xflex.top/live/94867658/46nfs2/1978.ts
-#EXTINF:-1 tvg-id="SBT" tvg-name="SBT RJ HD" tvg-logo="" tvg-chno="930" group-title="SBT",SBT RJ HD
-https://xflex.top/live/94867658/46nfs2/1979.ts
-#EXTINF:-1 tvg-id="SBT" tvg-name="SBT RS FHD" tvg-logo="" tvg-chno="931" group-title="SBT",SBT RS FHD
-https://xflex.top/live/94867658/46nfs2/1980.ts
-#EXTINF:-1 tvg-id="SBT" tvg-name="SBT RS HD" tvg-logo="" tvg-chno="932" group-title="SBT",SBT RS HD
-https://xflex.top/live/94867658/46nfs2/1981.ts
-#EXTINF:-1 tvg-id="SBT" tvg-name="SBT SP FHD" tvg-logo="" tvg-chno="933" group-title="SBT",SBT SP FHD
-https://xflex.top/live/94867658/46nfs2/1986.m3u8
-#EXTINF:-1 tvg-id="sbt-sp-hd" tvg-name="SBT SP HD" tvg-logo="" tvg-chno="934" group-title="SBT",SBT SP HD
-https://xflex.top/live/94867658/46nfs2/1987.m3u8
-#EXTINF:-1 tvg-id="SBT" tvg-name="SBT SP INTERIOR HD" tvg-logo="" tvg-chno="935" group-title="SBT",SBT SP INTERIOR HD
-https://xflex.top/live/94867658/46nfs2/1988.m3u8
-#EXTINF:-1 tvg-id="SBT" tvg-name="SBT SP SD" tvg-logo="" tvg-chno="936" group-title="SBT",SBT SP SD
-https://xflex.top/live/94867658/46nfs2/1989.m3u8
-#EXTINF:-1 tvg-id="SBT" tvg-name="SBT TV ALTEROSA FHD" tvg-logo="" tvg-chno="937" group-title="SBT",SBT TV ALTEROSA FHD
-https://xflex.top/live/94867658/46nfs2/1990.m3u8
-#EXTINF:-1 tvg-id="SBT" tvg-name="SBT TV ALTEROSA HD" tvg-logo="" tvg-chno="938" group-title="SBT",SBT TV ALTEROSA HD
-https://xflex.top/live/94867658/46nfs2/1991.m3u8
-#EXTINF:-1 tvg-id="SBT" tvg-name="SBT TV ARATU HD" tvg-logo="" tvg-chno="939" group-title="SBT",SBT TV ARATU HD
-https://xflex.top/live/94867658/46nfs2/1992.m3u8
-#EXTINF:-1 tvg-id="SBT" tvg-name="SBT TV JANGADEIRO FHD" tvg-logo="" tvg-chno="940" group-title="SBT",SBT TV JANGADEIRO FHD
-https://xflex.top/live/94867658/46nfs2/1993.m3u8
-#EXTINF:-1 tvg-id="SBT" tvg-name="SBT TV JANGADEIRO HD" tvg-logo="" tvg-chno="941" group-title="SBT",SBT TV JANGADEIRO HD
-https://xflex.top/live/94867658/46nfs2/1994.m3u8
-#EXTINF:-1 tvg-id="SBT" tvg-name="SBT TV SERRA DOURADA FHD" tvg-logo="" tvg-chno="942" group-title="SBT",SBT TV SERRA DOURADA FHD
-https://xflex.top/live/94867658/46nfs2/1997.m3u8
-#EXTINF:-1 tvg-id="SBT" tvg-name="SBT TV SERRA DOURADA HD" tvg-logo="" tvg-chno="943" group-title="SBT",SBT TV SERRA DOURADA HD
-https://xflex.top/live/94867658/46nfs2/1998.m3u8
-#EXTINF:-1 tvg-id="SBT" tvg-name="SBT VTV CAMPINAS FHD" tvg-logo="" tvg-chno="944" group-title="SBT",SBT VTV CAMPINAS FHD
-https://xflex.top/live/94867658/46nfs2/2000.m3u8
-#EXTINF:-1 tvg-id="SBT" tvg-name="SBT VTV CAMPINAS HD" tvg-logo="" tvg-chno="945" group-title="SBT",SBT VTV CAMPINAS HD
-https://xflex.top/live/94867658/46nfs2/2001.m3u8
-#EXTINF:-1 tvg-id="Adult Swim HD" tvg-name="ADULT SWIM FHD" tvg-logo="" tvg-chno="946" group-title="VARIEDADES",ADULT SWIM FHD
-https://xflex.top/live/94867658/46nfs2/1005.ts
-#EXTINF:-1 tvg-id="Adult Swim HD" tvg-name="ADULT SWIM HD" tvg-logo="" tvg-chno="947" group-title="VARIEDADES",ADULT SWIM HD
-https://xflex.top/live/94867658/46nfs2/1006.ts
-#EXTINF:-1 tvg-id="Adult Swim HD" tvg-name="ADULT SWIM SD" tvg-logo="" tvg-chno="948" group-title="VARIEDADES",ADULT SWIM SD
-https://xflex.top/live/94867658/46nfs2/1007.ts
-#EXTINF:-1 tvg-id="ARTE 1 HD" tvg-name="ARTE 1 FHD" tvg-logo="" tvg-chno="949" group-title="VARIEDADES",ARTE 1 FHD
-https://xflex.top/live/94867658/46nfs2/1021.ts
-#EXTINF:-1 tvg-id="ARTE 1 HD" tvg-name="ARTE 1 HD" tvg-logo="" tvg-chno="950" group-title="VARIEDADES",ARTE 1 HD
-https://xflex.top/live/94867658/46nfs2/1022.ts
-#EXTINF:-1 tvg-id="ARTE 1 HD" tvg-name="ARTE 1 SD" tvg-logo="" tvg-chno="951" group-title="VARIEDADES",ARTE 1 SD
-https://xflex.top/live/94867658/46nfs2/1023.ts
-#EXTINF:-1 tvg-id="CURTA" tvg-name="CURTA! FHD" tvg-logo="" tvg-chno="952" group-title="VARIEDADES",CURTA! FHD
-https://xflex.top/live/94867658/46nfs2/1130.m3u8
-#EXTINF:-1 tvg-id="CURTA" tvg-name="CURTA! HD" tvg-logo="" tvg-chno="953" group-title="VARIEDADES",CURTA! HD
-https://xflex.top/live/94867658/46nfs2/1131.m3u8
-#EXTINF:-1 tvg-id="CURTA" tvg-name="CURTA! SD" tvg-logo="" tvg-chno="954" group-title="VARIEDADES",CURTA! SD
-https://xflex.top/live/94867658/46nfs2/1132.m3u8
-#EXTINF:-1 tvg-id="DOG TV HD" tvg-name="DOG TV FHD" tvg-logo="" tvg-chno="955" group-title="VARIEDADES",DOG TV FHD
-https://xflex.top/live/94867658/46nfs2/1181.m3u8
-#EXTINF:-1 tvg-id="DOG TV HD" tvg-name="DOG TV HD" tvg-logo="" tvg-chno="956" group-title="VARIEDADES",DOG TV HD
-https://xflex.top/live/94867658/46nfs2/1182.m3u8
-#EXTINF:-1 tvg-id="DOG TV HD" tvg-name="DOG TV SD" tvg-logo="" tvg-chno="957" group-title="VARIEDADES",DOG TV SD
-https://xflex.top/live/94867658/46nfs2/1183.ts
-#EXTINF:-1 tvg-id="E!" tvg-name="E! FHD" tvg-logo="" tvg-chno="958" group-title="VARIEDADES",E! FHD
-https://xflex.top/live/94867658/46nfs2/1187.m3u8
-#EXTINF:-1 tvg-id="E!" tvg-name="E! HD" tvg-logo="" tvg-chno="959" group-title="VARIEDADES",E! HD
-https://xflex.top/live/94867658/46nfs2/1189.m3u8
-#EXTINF:-1 tvg-id="E!" tvg-name="E! SD" tvg-logo="" tvg-chno="960" group-title="VARIEDADES",E! SD
-https://xflex.top/live/94867658/46nfs2/1190.m3u8
-#EXTINF:-1 tvg-id="FASHION TV" tvg-name="FASHION TV FHD" tvg-logo="" tvg-chno="961" group-title="VARIEDADES",FASHION TV FHD
-https://xflex.top/live/94867658/46nfs2/1215.m3u8
-#EXTINF:-1 tvg-id="FASHION TV" tvg-name="FASHION TV HD" tvg-logo="" tvg-chno="962" group-title="VARIEDADES",FASHION TV HD
-https://xflex.top/live/94867658/46nfs2/1216.m3u8
-#EXTINF:-1 tvg-id="FASHION TV" tvg-name="FASHION TV SD" tvg-logo="" tvg-chno="963" group-title="VARIEDADES",FASHION TV SD
-https://xflex.top/live/94867658/46nfs2/1217.m3u8
-#EXTINF:-1 tvg-id="FOOD NETWORK HD" tvg-name="FOOD NETWORK FHD" tvg-logo="" tvg-chno="964" group-title="VARIEDADES",FOOD NETWORK FHD
-https://xflex.top/live/94867658/46nfs2/1222.m3u8
-#EXTINF:-1 tvg-id="FOOD NETWORK HD" tvg-name="FOOD NETWORK HD" tvg-logo="" tvg-chno="965" group-title="VARIEDADES",FOOD NETWORK HD
-https://xflex.top/live/94867658/46nfs2/1224.m3u8
-#EXTINF:-1 tvg-id="FOOD NETWORK HD" tvg-name="FOOD NETWORK SD" tvg-logo="" tvg-chno="966" group-title="VARIEDADES",FOOD NETWORK SD
-https://xflex.top/live/94867658/46nfs2/1225.m3u8
 #EXTINF:-1 tvg-id="ge-fast-fhd" tvg-name="GE FAST FHD⭐" tvg-logo="" tvg-chno="967" group-title="VARIEDADES",GE FAST FHD⭐
 https://xflex.top/live/94867658/46nfs2/1237.m3u8
 #EXTINF:-1 tvg-id="ge-fast-hd" tvg-name="GE FAST HD⭐" tvg-logo="" tvg-chno="968" group-title="VARIEDADES",GE FAST HD⭐
@@ -1943,42 +821,18 @@ https://xflex.top/live/94867658/46nfs2/1301.m3u8
 https://xflex.top/live/94867658/46nfs2/1302.m3u8
 #EXTINF:-1 tvg-id="globo-play-novelas-sd" tvg-name="GLOBO PLAY NOVELAS SD⭐" tvg-logo="" tvg-chno="972" group-title="VARIEDADES",GLOBO PLAY NOVELAS SD⭐
 https://xflex.top/live/94867658/46nfs2/1303.m3u8
-#EXTINF:-1 tvg-id="Globoplay Novelas" tvg-name="GLOBOPLAY NOVELAS FHD" tvg-logo="" tvg-chno="973" group-title="VARIEDADES",GLOBOPLAY NOVELAS FHD
-https://xflex.top/live/94867658/46nfs2/1608.m3u8
-#EXTINF:-1 tvg-id="Globoplay Novelas" tvg-name="GLOBOPLAY NOVELAS HD" tvg-logo="" tvg-chno="974" group-title="VARIEDADES",GLOBOPLAY NOVELAS HD
-https://xflex.top/live/94867658/46nfs2/1609.m3u8
-#EXTINF:-1 tvg-id="Globoplay Novelas" tvg-name="GLOBOPLAY NOVELAS SD" tvg-logo="" tvg-chno="975" group-title="VARIEDADES",GLOBOPLAY NOVELAS SD
-https://xflex.top/live/94867658/46nfs2/1610.m3u8
 #EXTINF:-1 tvg-id="gnt-fhd" tvg-name="GNT FHD⭐" tvg-logo="" tvg-chno="976" group-title="VARIEDADES",GNT FHD⭐
 https://xflex.top/live/94867658/46nfs2/1624.m3u8
-#EXTINF:-1 tvg-id="GNT HD" tvg-name="GNT FHD" tvg-logo="" tvg-chno="977" group-title="VARIEDADES",GNT FHD
-https://xflex.top/live/94867658/46nfs2/1625.m3u8
 #EXTINF:-1 tvg-id="gnt-hd" tvg-name="GNT HD⭐" tvg-logo="" tvg-chno="978" group-title="VARIEDADES",GNT HD⭐
 https://xflex.top/live/94867658/46nfs2/1626.m3u8
-#EXTINF:-1 tvg-id="GNT HD" tvg-name="GNT HD" tvg-logo="" tvg-chno="979" group-title="VARIEDADES",GNT HD
-https://xflex.top/live/94867658/46nfs2/1627.m3u8
 #EXTINF:-1 tvg-id="gnt-sd" tvg-name="GNT SD⭐" tvg-logo="" tvg-chno="980" group-title="VARIEDADES",GNT SD⭐
 https://xflex.top/live/94867658/46nfs2/1628.m3u8
-#EXTINF:-1 tvg-id="GNT HD" tvg-name="GNT SD" tvg-logo="" tvg-chno="981" group-title="VARIEDADES",GNT SD
-https://xflex.top/live/94867658/46nfs2/1629.m3u8
-#EXTINF:-1 tvg-id="LIFETIME" tvg-name="LIFETIME FHD" tvg-logo="" tvg-chno="982" group-title="VARIEDADES",LIFETIME FHD
-https://xflex.top/live/94867658/46nfs2/1684.m3u8
-#EXTINF:-1 tvg-id="LIFETIME" tvg-name="LIFETIME HD" tvg-logo="" tvg-chno="983" group-title="VARIEDADES",LIFETIME HD
-https://xflex.top/live/94867658/46nfs2/1685.m3u8
-#EXTINF:-1 tvg-id="LIFETIME" tvg-name="LIFETIME SD" tvg-logo="" tvg-chno="984" group-title="VARIEDADES",LIFETIME SD
-https://xflex.top/live/94867658/46nfs2/1686.m3u8
 #EXTINF:-1 tvg-id="malha-o-fast-fhd" tvg-name="MALHAÇÃO FAST FHD⭐" tvg-logo="" tvg-chno="985" group-title="VARIEDADES",MALHAÇÃO FAST FHD⭐
 https://xflex.top/live/94867658/46nfs2/1688.m3u8
-#EXTINF:-1 tvg-id="Malhacao Fast" tvg-name="MALHACAO FAST FHD" tvg-logo="" tvg-chno="986" group-title="VARIEDADES",MALHACAO FAST FHD
-https://xflex.top/live/94867658/46nfs2/1689.ts
 #EXTINF:-1 tvg-id="malha-o-fast-hd" tvg-name="MALHAÇÃO FAST HD⭐" tvg-logo="" tvg-chno="987" group-title="VARIEDADES",MALHAÇÃO FAST HD⭐
 https://xflex.top/live/94867658/46nfs2/1690.m3u8
-#EXTINF:-1 tvg-id="Malhacao Fast" tvg-name="MALHACAO FAST HD" tvg-logo="" tvg-chno="988" group-title="VARIEDADES",MALHACAO FAST HD
-https://xflex.top/live/94867658/46nfs2/1691.ts
 #EXTINF:-1 tvg-id="malha-o-fast-sd" tvg-name="MALHAÇÃO FAST SD⭐" tvg-logo="" tvg-chno="989" group-title="VARIEDADES",MALHAÇÃO FAST SD⭐
 https://xflex.top/live/94867658/46nfs2/1692.m3u8
-#EXTINF:-1 tvg-id="Malhacao Fast" tvg-name="MALHACAO FAST SD" tvg-logo="" tvg-chno="990" group-title="VARIEDADES",MALHACAO FAST SD
-https://xflex.top/live/94867658/46nfs2/1693.ts
 #EXTINF:-1 tvg-id="modo-viagem-fhd" tvg-name="MODO VIAGEM FHD⭐" tvg-logo="" tvg-chno="991" group-title="VARIEDADES",MODO VIAGEM FHD⭐
 https://xflex.top/live/94867658/46nfs2/1718.m3u8
 #EXTINF:-1 tvg-id="GLOBO SAO PAULO" tvg-name="MODO VIAGEM FHD" tvg-logo="" tvg-chno="992" group-title="VARIEDADES",MODO VIAGEM FHD
@@ -1989,46 +843,12 @@ https://xflex.top/live/94867658/46nfs2/1720.m3u8
 https://xflex.top/live/94867658/46nfs2/1721.m3u8
 #EXTINF:-1 tvg-id="modo-viagem-sd" tvg-name="MODO VIAGEM SD⭐" tvg-logo="" tvg-chno="995" group-title="VARIEDADES",MODO VIAGEM SD⭐
 https://xflex.top/live/94867658/46nfs2/1722.m3u8
-#EXTINF:-1 tvg-id="GLOBO SAO PAULO" tvg-name="MODO VIAGEM SD" tvg-logo="" tvg-chno="996" group-title="VARIEDADES",MODO VIAGEM SD
-https://xflex.top/live/94867658/46nfs2/1723.m3u8
-#EXTINF:-1 tvg-id="Polishop" tvg-name="POLISHOP SD" tvg-logo="" tvg-chno="997" group-title="VARIEDADES",POLISHOP SD
-https://xflex.top/live/94867658/46nfs2/1770.m3u8
 #EXTINF:-1 tvg-id="receitas-fast-fhd" tvg-name="RECEITAS FAST FHD⭐" tvg-logo="" tvg-chno="998" group-title="VARIEDADES",RECEITAS FAST FHD⭐
 https://xflex.top/live/94867658/46nfs2/1916.m3u8
 #EXTINF:-1 tvg-id="receitas-fast-hd" tvg-name="RECEITAS FAST HD⭐" tvg-logo="" tvg-chno="999" group-title="VARIEDADES",RECEITAS FAST HD⭐
 https://xflex.top/live/94867658/46nfs2/1917.m3u8
 #EXTINF:-1 tvg-id="receitas-fast-sd" tvg-name="RECEITAS FAST SD⭐" tvg-logo="" tvg-chno="1000" group-title="VARIEDADES",RECEITAS FAST SD⭐
 https://xflex.top/live/94867658/46nfs2/1918.m3u8
-#EXTINF:-1 tvg-id="Sabor & Arte" tvg-name="SABOR E ARTE HD" tvg-logo="" tvg-chno="1001" group-title="VARIEDADES",SABOR E ARTE HD
-https://xflex.top/live/94867658/46nfs2/1963.ts
-#EXTINF:-1 tvg-id="TLC HD" tvg-name="TLC FHD" tvg-logo="" tvg-chno="1002" group-title="VARIEDADES",TLC FHD
-https://xflex.top/live/94867658/46nfs2/2089.m3u8
-#EXTINF:-1 tvg-id="TLC HD" tvg-name="TLC HD" tvg-logo="" tvg-chno="1003" group-title="VARIEDADES",TLC HD
-https://xflex.top/live/94867658/46nfs2/2091.m3u8
-#EXTINF:-1 tvg-id="TLC HD" tvg-name="TLC SD" tvg-logo="" tvg-chno="1004" group-title="VARIEDADES",TLC SD
-https://xflex.top/live/94867658/46nfs2/2092.m3u8
-#EXTINF:-1 tvg-id="TNT NOVELAS" tvg-name="TNT NOVELAS FHD" tvg-logo="" tvg-chno="1005" group-title="VARIEDADES",TNT NOVELAS FHD
-https://xflex.top/live/94867658/46nfs2/2096.ts
-#EXTINF:-1 tvg-id="TRACE BRASIL HD" tvg-name="TRACE BRAZUCA FHD" tvg-logo="" tvg-chno="1006" group-title="VARIEDADES",TRACE BRAZUCA FHD
-https://xflex.top/live/94867658/46nfs2/2108.m3u8
-#EXTINF:-1 tvg-id="TRACE BRASIL HD" tvg-name="TRACE BRAZUCA HD" tvg-logo="" tvg-chno="1007" group-title="VARIEDADES",TRACE BRAZUCA HD
-https://xflex.top/live/94867658/46nfs2/2109.m3u8
-#EXTINF:-1 tvg-id="TRACE BRASIL HD" tvg-name="TRACE BRAZUCA SD" tvg-logo="" tvg-chno="1008" group-title="VARIEDADES",TRACE BRAZUCA SD
-https://xflex.top/live/94867658/46nfs2/2110.m3u8
-#EXTINF:-1 tvg-id="UNIVERSAL REALITY" tvg-name="UNIVERSAL REALITY FHD" tvg-logo="" tvg-chno="1009" group-title="VARIEDADES",UNIVERSAL REALITY FHD
-https://xflex.top/live/94867658/46nfs2/2163.ts
-#EXTINF:-1 tvg-id="UOL TV" tvg-name="UOL TV FHD" tvg-logo="" tvg-chno="1010" group-title="VARIEDADES",UOL TV FHD
-https://xflex.top/live/94867658/46nfs2/2168.ts
-#EXTINF:-1 tvg-id="uol-tv-hd" tvg-name="UOL TV HD" tvg-logo="" tvg-chno="1011" group-title="VARIEDADES",UOL TV HD
-https://xflex.top/live/94867658/46nfs2/2205.ts
-#EXTINF:-1 tvg-id="uol-tv-sd" tvg-name="UOL TV SD" tvg-logo="" tvg-chno="1012" group-title="VARIEDADES",UOL TV SD
-https://xflex.top/live/94867658/46nfs2/2206.ts
-#EXTINF:-1 tvg-id="WOOHOO HD" tvg-name="WOOHOO FHD" tvg-logo="" tvg-chno="1013" group-title="VARIEDADES",WOOHOO FHD
-https://xflex.top/live/94867658/46nfs2/2181.m3u8
-#EXTINF:-1 tvg-id="WOOHOO HD" tvg-name="WOOHOO HD" tvg-logo="" tvg-chno="1014" group-title="VARIEDADES",WOOHOO HD
-https://xflex.top/live/94867658/46nfs2/2183.m3u8
-#EXTINF:-1 tvg-id="WOOHOO HD" tvg-name="WOOHOO SD" tvg-logo="" tvg-chno="1015" group-title="VARIEDADES",WOOHOO SD
-https://xflex.top/live/94867658/46nfs2/2184.ts
 #EXTINF:-1 tvg-id="dpa-fast-fhd" tvg-name="DPA FAST FHD⭐" tvg-logo="" tvg-chno="1016" group-title="24 HORAS",DPA FAST FHD⭐
 https://xflex.top/live/94867658/46nfs2/1184.m3u8
 #EXTINF:-1 tvg-id="dpa-fast-hd" tvg-name="DPA FAST HD⭐" tvg-logo="" tvg-chno="1017" group-title="24 HORAS",DPA FAST HD⭐
